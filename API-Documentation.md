@@ -1,2 +1,20 @@
-## Dostępne Kontrolery
-- [GameNoteController](API-Documentation/GameNoteController)
+# API Documentation
+
+This page contains API documentation for the RPG Handy Helper project.
+
+## API Structure
+All API endpoints are available under the base path `/api/v1`.
+
+## Controller Categories
+
+### Notes
+- [GameNoteController](API-Documentation/GameNoteController) - Game notes management
+
+### Other Categories
+*Links to documentation for other controllers will be added here as they are created.*
+
+## Data Formats
+The API uses JSON format for data exchange. Most endpoints return data as `Map<String, Object>`.
+
+## Authentication
+Endpoints requiring authentication are located under the path `/api/v1/authorized/*`.
