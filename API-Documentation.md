@@ -8,7 +8,7 @@ All API endpoints are available under the base path `/api/v1`.
 ## Controller Categories
 
 ### Notes
-- [GameNoteController](API-Documentation/GameNoteController) - Game notes management
+- [GameNoteController](GameNoteController) - Game notes management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*

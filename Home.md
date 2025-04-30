@@ -10,4 +10,4 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
 
 ## Navigation
 - API Documentation
-  - [GameNoteController](API-Documentation/GameNoteController) - Managing game notes
+  - [GameNoteController](GameNoteController) - Managing game notes

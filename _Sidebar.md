@@ -2,5 +2,5 @@
 
 * [Home](Home)
 * [API Documentation](API-Documentation)
-  * [GameNoteController](API-Documentation/GameNoteController)
-  * <!-- More controllers will be added here -->
+  * [GameNoteController](GameNoteController)
+ <!--  More controllers will be added here -->
