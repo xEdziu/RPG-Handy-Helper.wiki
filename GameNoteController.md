@@ -8,7 +8,7 @@ This page contains documentation for the `GameNoteController` class, which handl
 
 ## Authentication
 All requests to this controller require an XSRF token to be included in the headers. Example:
-```json
+```
 headers: {
   "X-XSRF-TOKEN": "<csrfToken>"
 }
