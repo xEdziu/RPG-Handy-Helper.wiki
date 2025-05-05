@@ -9,7 +9,7 @@ This page contains documentation for the `SchedulerController` class, which hand
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
 Example:  
-```http
+```
 headers: {
   "X-XSRF-TOKEN": "<csrfToken>"
 }
@@ -141,7 +141,7 @@ headers: {
   "message": "Utworzono harmonogram.",
   "error": 200,
   "timestamp": "...",
-  "scheduler": { ... }
+  "scheduler": "..."
 }
 ```
 
@@ -294,7 +294,7 @@ headers: {
   "message": "Zaktualizowano scheduler.",
   "error": 200,
   "timestamp": "...",
-  "scheduler": { ... }
+  "scheduler": "..."
 }
 ```
 
@@ -310,7 +310,7 @@ headers: {
   "message": "Pobrano listę schedulerów.",
   "error": 200,
   "timestamp": "...",
-  "schedulers": [ ... ]
+  "schedulers": "..."
 }
 ```
 
@@ -326,7 +326,7 @@ headers: {
   "message": "Pobrano scheduler.",
   "error": 200,
   "timestamp": "...",
-  "scheduler": { ... }
+  "scheduler": "..."
 }
 ```
 
