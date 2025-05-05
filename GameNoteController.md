@@ -76,6 +76,7 @@ headers: {
     "timestamp": "2025-04-30T12:00:00.000+00:00",
     "gameNotes": [
       {
+        "id": 1,
         "title": "My First Note",
         "content": "This is the content of the note.",
         "createdAt": "2025-04-30T12:00:00.000+00:00",
@@ -99,6 +100,7 @@ headers: {
     "error": 200,
     "timestamp": "2025-04-30T12:00:00.000+00:00",
     "gameNote": {
+      "id": 1,
       "title": "My First Note",
       "content": "This is the content of the note.",
       "createdAt": "2025-04-30T12:00:00.000+00:00",
@@ -124,6 +126,7 @@ headers: {
     "timestamp": "2025-04-30T12:00:00.000+00:00",
     "gameNotes": [
       {
+        "id": 1,
         "title": "My First Note",
         "content": "This is the content of the note.",
         "createdAt": "2025-04-30T12:00:00.000+00:00",
