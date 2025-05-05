@@ -10,6 +10,9 @@ All API endpoints are available under the base path `/api/v1`.
 ### Notes
 - [GameNoteController](GameNoteController) - Game notes management
 
+### Scheduler
+- [SchedulerController](SchedulerController) - Scheduler management
+
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*
 
