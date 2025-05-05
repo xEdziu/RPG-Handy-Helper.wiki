@@ -79,7 +79,9 @@ headers: {
         "title": "My First Note",
         "content": "This is the content of the note.",
         "createdAt": "2025-04-30T12:00:00.000+00:00",
-        "updatedAt": "2025-04-30T12:00:00.000+00:00"
+        "updatedAt": "2025-04-30T12:00:00.000+00:00",
+        "gameName": "Example Game",
+        "rpgSystemName": "Dungeons & Dragons"
       }
     ]
   }
@@ -100,7 +102,9 @@ headers: {
       "title": "My First Note",
       "content": "This is the content of the note.",
       "createdAt": "2025-04-30T12:00:00.000+00:00",
-      "updatedAt": "2025-04-30T12:00:00.000+00:00"
+      "updatedAt": "2025-04-30T12:00:00.000+00:00",
+      "gameName": "Example Game",
+      "rpgSystemName": "Dungeons & Dragons"
     }
   }
   ```
@@ -123,7 +127,9 @@ headers: {
         "title": "My First Note",
         "content": "This is the content of the note.",
         "createdAt": "2025-04-30T12:00:00.000+00:00",
-        "updatedAt": "2025-04-30T12:00:00.000+00:00"
+        "updatedAt": "2025-04-30T12:00:00.000+00:00",
+        "gameName": "Example Game",
+        "rpgSystemName": "Dungeons & Dragons"
       }
     ]
   }
