@@ -76,13 +76,19 @@ headers: {
     "dateRanges": [
       {
         "startDate": "2025-12-20",
-        "endDate": "2025-12-22",
+        "endDate": "2025-12-22"
+      },
+      {
+        "startDate": "2025-12-27",
+        "endDate": "2025-12-28"
+      }
+    ],
+    "timeRanges": [
+      {
         "startTime": "18:00:00",
         "endTime": "22:00:00"
       },
       {
-        "startDate": "2025-12-27",
-        "endDate": "2025-12-28",
         "startTime": "19:00:00",
         "endTime": "23:30:00"
       }
@@ -107,7 +113,7 @@ headers: {
   },
   "message": "Utworzono harmonogram.",
   "error": 200,
-  "timestamp": "2025-05-05T20:24:20.434+00:00"
+  "timestamp": "2025-05-06T00:01:42.767+00:00"
 }
 ```
 
