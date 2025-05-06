@@ -19,8 +19,8 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                  | Description                                         |
-|-------------|---------------------------------------|-----------------------------------------------------|
+| HTTP Method | Path                                  | Description                                        |
+|-------------|---------------------------------------|----------------------------------------------------|
 | POST        | `/create`                             | Creates a new scheduler                            |
 | GET         | `/forGame/{gameId}`                   | Gets schedulers for a specific game                |
 | GET         | `/{schedulerId}`                      | Gets a scheduler by ID                             |
@@ -32,6 +32,7 @@ headers: {
 | POST        | `/submitAvailability`                 | Submits availability for a scheduler               |
 | PUT         | `/editAvailability`                   | Edits previously submitted availability            |
 | GET         | `/availability/{schedulerId}`         | Gets current user's submitted availability         |
+| GET         | `/availability/{schedulerId}/all`     | Gets all user's submitted availability             |
 
 ---
 
@@ -352,6 +353,71 @@ headers: {
   "message": "Pobrano dostępność gracza.",
   "error": 200,
   "timestamp": "2025-05-06T00:28:14.859+00:00"
+}
+```
+
+### Get All Players' Availability
+**Method:** `GET`
+**Path:** `/availability/{schedulerId}/all`
+
+#### Response
+```json
+{
+  "availability": [
+    {
+      "playerId": 1,
+      "availability": [
+        {
+          "startDateTime": "2025-12-20T18:00:00",
+          "endDateTime": "2025-12-20T22:00:00",
+          "availabilityType": "YES"
+        },
+        {
+          "startDateTime": "2025-12-21T19:00:00",
+          "endDateTime": "2025-12-21T23:00:00",
+          "availabilityType": "MAYBE"
+        },
+        {
+          "startDateTime": "2025-12-27T18:00:00",
+          "endDateTime": "2025-12-27T21:00:00",
+          "availabilityType": "NO"
+        },
+        {
+          "startDateTime": "2025-12-28T19:30:00",
+          "endDateTime": "2025-12-28T23:30:00",
+          "availabilityType": "NO"
+        }
+      ]
+    },
+    {
+      "playerId": 2,
+      "availability": [
+        {
+          "startDateTime": "2025-12-20T18:00:00",
+          "endDateTime": "2025-12-20T22:00:00",
+          "availabilityType": "YES"
+        },
+        {
+          "startDateTime": "2025-12-21T19:00:00",
+          "endDateTime": "2025-12-21T23:00:00",
+          "availabilityType": "MAYBE"
+        },
+        {
+          "startDateTime": "2025-12-27T18:00:00",
+          "endDateTime": "2025-12-27T21:00:00",
+          "availabilityType": "NO"
+        },
+        {
+          "startDateTime": "2025-12-28T19:30:00",
+          "endDateTime": "2025-12-28T23:30:00",
+          "availabilityType": "NO"
+        }
+      ]
+    }
+  ],
+  "message": "Pobrano dostępność graczy.",
+  "error": 200,
+  "timestamp": "2025-05-06T07:34:33.664+00:00"
 }
 ```
 
