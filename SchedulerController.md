@@ -129,15 +129,32 @@ headers: {
 #### Request
 ```json
 {
-  "title": "Next RPG Session",
-  "deadline": "2025-05-12T20:00:00",
-  "minimumSessionDurationMinutes": 180,
+  "title": "Spotkanie RPG: Początek Kampanii",
+  "deadline": "2026-12-15T23:59:59",
+  "minimumSessionDurationMinutes": 60,
   "gameId": 1,
-  "creatorId": 2,
+  "creatorId": 1,
   "dateRanges": [
-    { "startDate": "2025-05-13", "endDate": "2025-05-14", "startTime": "18:00", "endTime": "23:00" }
+    {
+      "startDate": "2025-12-20",
+      "endDate": "2025-12-22"
+    },
+    {
+      "startDate": "2025-12-27",
+      "endDate": "2025-12-28"
+    }
   ],
-  "participantIds": [2, 3, 4]
+  "timeRanges": [
+    {
+      "startTime": "18:00:00",
+      "endTime": "22:00:00"
+    },
+    {
+      "startTime": "19:00:00",
+      "endTime": "23:30:00"
+    }
+  ],
+  "participantIds": [1, 2]
 }
 ```
 
@@ -161,16 +178,60 @@ headers: {
 ```json
 {
   "schedulerId": 1,
-  "playerId": 3,
   "slots": [
     {
-      "startDateTime": "2025-05-13T19:00:00",
-      "endDateTime": "2025-05-13T22:00:00",
+      "startDateTime": "2025-12-20T18:00:00",
+      "endDateTime": "2025-12-20T22:00:00",
       "availabilityType": "YES"
+    },
+    {
+      "startDateTime": "2025-12-21T19:00:00",
+      "endDateTime": "2025-12-21T23:00:00",
+      "availabilityType": "YES"
+    },
+    {
+      "startDateTime": "2025-12-27T18:00:00",
+      "endDateTime": "2025-12-27T21:00:00",
+      "availabilityType": "NO"
+    },
+    {
+      "startDateTime": "2025-12-28T19:30:00",
+      "endDateTime": "2025-12-28T23:30:00",
+      "availabilityType": "NO"
     }
   ]
 }
 ```
+
+### Response
+```json
+{
+  "schedulerId": 1,
+  "slots": [
+    {
+      "startDateTime": "2025-12-20T18:00:00",
+      "endDateTime": "2025-12-20T22:00:00",
+      "availabilityType": "YES"
+    },
+    {
+      "startDateTime": "2025-12-21T19:00:00",
+      "endDateTime": "2025-12-21T23:00:00",
+      "availabilityType": "YES"
+    },
+    {
+      "startDateTime": "2025-12-27T18:00:00",
+      "endDateTime": "2025-12-27T21:00:00",
+      "availabilityType": "NO"
+    },
+    {
+      "startDateTime": "2025-12-28T19:30:00",
+      "endDateTime": "2025-12-28T23:30:00",
+      "availabilityType": "NO"
+    }
+  ]
+}
+```
+
 
 ---
 
@@ -219,14 +280,19 @@ headers: {
 {
   "message": "Pobrano proponowane przedziały.",
   "error": 200,
-  "timestamp": "...",
   "suggestedSlots": [
     {
-      "start": "2025-05-13T19:00:00",
-      "end": "2025-05-13T22:00:00",
-      "weightOfTimeSlot": 2.5
+      "start": "2025-12-20T18:00:00",
+      "end": "2025-12-20T22:00:00",
+      "weightOfTimeSlot": 2
+    },
+    {
+      "start": "2025-12-21T19:00:00",
+      "end": "2025-12-21T23:00:00",
+      "weightOfTimeSlot": 1.5
     }
-  ]
+  ],
+  "timestamp": "2025-05-06T00:29:08.891+00:00"
 }
 ```
 
@@ -258,19 +324,34 @@ headers: {
 #### Response
 ```json
 {
-  "message": "Pobrano dostępność gracza.",
-  "error": 200,
-  "timestamp": "...",
   "availability": {
-    "playerId": 3,
+    "playerId": 1,
     "availability": [
       {
-        "startDateTime": "2025-05-13T19:00:00",
-        "endDateTime": "2025-05-13T22:00:00",
+        "startDateTime": "2025-12-20T18:00:00",
+        "endDateTime": "2025-12-20T22:00:00",
         "availabilityType": "YES"
+      },
+      {
+        "startDateTime": "2025-12-21T19:00:00",
+        "endDateTime": "2025-12-21T23:00:00",
+        "availabilityType": "YES"
+      },
+      {
+        "startDateTime": "2025-12-27T18:00:00",
+        "endDateTime": "2025-12-27T21:00:00",
+        "availabilityType": "NO"
+      },
+      {
+        "startDateTime": "2025-12-28T19:30:00",
+        "endDateTime": "2025-12-28T23:30:00",
+        "availabilityType": "NO"
       }
     ]
-  }
+  },
+  "message": "Pobrano dostępność gracza.",
+  "error": 200,
+  "timestamp": "2025-05-06T00:28:14.859+00:00"
 }
 ```
 
@@ -284,13 +365,30 @@ headers: {
 ```json
 {
   "schedulerId": 1,
-  "title": "Updated RPG Session",
-  "deadline": "2025-05-13T20:00:00",
-  "minimumSessionDurationMinutes": 120,
+  "title": "Zmieniony tytuł sesji RPG",
+  "deadline": "2025-12-20T20:00:00",
+  "minimumSessionDurationMinutes": 180,
   "dateRanges": [
-    { "startDate": "2025-05-14", "endDate": "2025-05-14", "startTime": "18:00", "endTime": "22:00" }
+    {
+      "startDate": "2025-12-25",
+      "endDate": "2025-12-27"
+    },
+    {
+      "startDate": "2025-12-30",
+      "endDate": "2025-12-31"
+    }
   ],
-  "participantIds": [2, 3]
+  "timeRanges": [
+    {
+      "startTime": "18:00:00",
+      "endTime": "22:00:00"
+    },
+    {
+      "startTime": "19:00:00",
+      "endTime": "23:30:00"
+    }
+  ],
+  "participantIds": [1, 2]
 }
 ```
 
