@@ -13,6 +13,9 @@ All API endpoints are available under the base path `/api/v1`.
 ### Scheduler
 - [SchedulerController](SchedulerController) - Scheduler management
 
+### User
+- [UserController](UserController) - User management
+
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*
 
