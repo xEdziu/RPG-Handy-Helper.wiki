@@ -1,0 +1,229 @@
+# UserController
+
+This page contains documentation for the `UserController` class, which handles authenticated user operations and admin user management.
+
+## Basic Information  
+**Base Path:** `/api/v1/authorized`  
+**Package:** `dev.goral.rpgmanager.user`  
+
+## Authentication  
+All requests to this controller require an XSRF token to be included in the headers.  
+Example:
+```http
+headers: {
+  "X-XSRF-TOKEN": "<csrfToken>"
+}
+```
+
+---
+
+## Endpoint Summary
+
+| HTTP Method | Path                              | Description                                  |
+|-------------|-----------------------------------|----------------------------------------------|
+| GET         | `/user`                           | Returns basic info about the logged-in user  |
+| POST        | `/setPassword`                    | Sets the password for a Discord-created user |
+| POST        | `/user/setUserPhotoPath`          | Sets the user's photo path (URL string)      |
+| PUT         | `/user/update`                    | Updates user profile data                    |
+| POST        | `/user/photo`                     | Uploads a new profile photo (multipart file) |
+| GET         | `/user/photo/{filename}`          | Returns user photo as byte array             |
+| GET         | `/admin/user/all`                 | Gets a list of all users (ADMIN only)        |
+| POST        | `/admin/user/create`              | Creates a new user (ADMIN only)              |
+
+---
+
+## Endpoint Details
+
+### Get Authorized User
+**Method:** `GET`  
+**Path:** `/user`
+
+#### Response
+```json
+{
+  "username": "user1",
+  "firstName": "John",
+  "surname": "Doe",
+  "email": "john.doe@example.com",
+  "userPhotoPath": "/img/profilePics/defaultProfilePic.png"
+}
+```
+
+#### Possible Errors
+- `401 Unauthorized`: User is not logged in.
+- `500 Internal Server Error`: User object could not be resolved.
+
+---
+
+### Set Password
+**Method:** `POST`  
+**Path:** `/setPassword`
+
+#### Request
+```json
+{
+  "password": "SecurePassword123!"
+}
+```
+
+#### Response
+```json
+{
+  "message": "Hasło zostało ustawione",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Password too weak or already set.
+- `401 Unauthorized`: User not authenticated or OAuth account mismatch.
+
+---
+
+### Set User Photo Path
+**Method:** `POST`  
+**Path:** `/user/setUserPhotoPath`
+
+#### Request
+```json
+"/img/profilePics/customPic.png"
+```
+
+#### Response
+```json
+{
+  "message": "Zdjęcie profilowe zostało ustawione.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: User not authenticated.
+
+---
+
+### Update Profile
+**Method:** `PUT`  
+**Path:** `/user/update`
+
+#### Request
+```json
+{
+  "username": "newUser",
+  "firstName": "New",
+  "surname": "Name",
+  "email": "new.email@example.com"
+}
+```
+
+#### Response
+```json
+{
+  "message": "Profil zaktualizowany.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Invalid fields or duplicate username.
+- `401 Unauthorized`: Not logged in.
+- `404 Not Found`: User not found.
+
+---
+
+### Upload Profile Photo
+**Method:** `POST`  
+**Path:** `/user/photo`
+
+#### Request
+Form-data:
+- `file`: Image file (JPEG/PNG, max 5MB)
+
+#### Response
+```json
+{
+  "message": "Zdjęcie profilowe zaktualizowane.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: No file provided, invalid type, or too large.
+- `401 Unauthorized`: User not authenticated.
+
+---
+
+### Get User Photo
+**Method:** `GET`  
+**Path:** `/user/photo/{filename}`
+
+#### Response
+- Returns image file (Content-Type: image/jpeg or image/png)
+
+#### Possible Errors
+- `400 Bad Request`: Invalid filename.
+- `404 Not Found`: File does not exist.
+
+---
+
+### Get All Users (ADMIN only)
+**Method:** `GET`  
+**Path:** `/admin/user/all`
+
+#### Response
+```json
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@example.com",
+    "role": "ROLE_ADMIN"
+  }
+]
+```
+
+#### Possible Errors
+- `403 Forbidden`: User is not an admin.
+- `401 Unauthorized`: Not logged in.
+
+---
+
+### Create User (ADMIN only)
+**Method:** `POST`  
+**Path:** `/admin/user/create`
+
+#### Request
+```json
+{
+  "username": "newuser",
+  "firstName": "Alice",
+  "surname": "Cooper",
+  "email": "alice.cooper@example.com",
+  "password": "StrongPass123!",
+  "role": "ROLE_USER"
+}
+```
+
+#### Response
+```json
+{
+  "message": "Użytkownik został utworzony.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Missing fields, weak password, or duplicate username/email.
+- `403 Forbidden`: User is not an admin.
+
+---
+
+## Common Troubleshooting Tips
+- **Missing XSRF Token**: Ensure the `X-XSRF-TOKEN` header is included in every request.
+- **Invalid Fields**: Double-check the request body for missing or invalid fields.
+- **Permission Issues**: Verify that the user has the necessary permissions for the requested operation.
