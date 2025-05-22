@@ -9,7 +9,7 @@ This page contains documentation for the `UserController` class, which handles a
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
 Example:
-```http
+```
 headers: {
   "X-XSRF-TOKEN": "<csrfToken>"
 }
