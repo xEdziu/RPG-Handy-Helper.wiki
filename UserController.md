@@ -27,7 +27,7 @@ headers: {
 | PUT         | `/user/update`                    | Updates user profile data                    |
 | POST        | `/user/photo`                     | Uploads a new profile photo (multipart file) |
 | GET         | `/user/photo/{filename}`          | Returns user photo as byte array             |
-| GET         | `/user/photo/username/{username}` | Returns usernames' photo as byte array       |
+| GET         | `/user/photo/username/{username}` | Returns usernames' profile pic path          |
 | GET         | `/user/photo/defaults`            | Get a list of default profile pictures       |
 | GET         | `/admin/user/all`                 | Gets a list of all users (ADMIN only)        |
 | POST        | `/admin/user/create`              | Creates a new user (ADMIN only)              |
@@ -172,15 +172,21 @@ Form-data:
 
 ---
 
-### Get Usernames' Photo
+### Get Usernames' Photo Path
 **Method:** `GET`  
 **Path:** `/user/photo/username/{username}`
 
 #### Response
-- Returns image file (Content-Type: image/jpeg or image/png)
+```json
+{
+  "message": "Pobrano ścieżkę zdjęciową do profilu użytkownika.",
+  "error": 200,
+  "userPhotoPath": "/img/profilePics/defaultProfilePic.png",
+  "timestamp": "..."
+}
+```
 
 #### Possible Errors
-- `400 Bad Request`: Invalid filename.
 - `404 Not Found`: User not found.
 - `404 Not Found`: File does not exist.
 
