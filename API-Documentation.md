@@ -17,9 +17,9 @@ All API endpoints are available under the base path `/api/v1`.
 - [UserController](UserController) - User management
 
 ### Cyberpunk Red
-- [CpRedAmmunitionController](AmmunitionController) - Ammunition management
-- [CpRedArmorsController](ArmorsController) - Armors management
-- [CpRedClassesController](ClassesController) - Classes management
+- [CpRedAmmunitionController](CpRed/AmmunitionController.md) - Ammunition management
+- [CpRedArmorsController](CpRed/ArmorsController.md) - Armors management
+- [CpRedClassesController](CpRed/ClassesController.md) - Classes management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*
