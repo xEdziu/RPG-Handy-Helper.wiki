@@ -204,6 +204,8 @@ Form-data:
 }
 ```
 
+---
+
 ### Get All Users (ADMIN only)
 **Method:** `GET`  
 **Path:** `/admin/user/all`
