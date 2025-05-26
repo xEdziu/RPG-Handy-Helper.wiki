@@ -28,6 +28,7 @@ headers: {
 | POST        | `/user/photo`                     | Uploads a new profile photo (multipart file) |
 | GET         | `/user/photo/{filename}`          | Returns user photo as byte array             |
 | GET         | `/user/photo/{username}`          | Returns usernames' photo as byte array       |
+| GET         | `/user/photo/defaults`            | Get a list of default profile pictures       |
 | GET         | `/admin/user/all`                 | Gets a list of all users (ADMIN only)        |
 | POST        | `/admin/user/create`              | Creates a new user (ADMIN only)              |
 
@@ -184,6 +185,24 @@ Form-data:
 - `404 Not Found`: File does not exist.
 
 ---
+
+### Get a list of default profile pictures
+**Method:** `GET`  
+**Path:** `/user/photo/defaults`
+
+#### Response
+```json
+{
+  "defaultProfilePics": [
+    "/img/profilePics/defaultProfilePic-blue.png",
+     "...",
+    "/img/profilePics/defaultProfilePic.png"
+  ],
+  "message": "Pobrano domyślne zdjęcia profilowe.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
 
 ### Get All Users (ADMIN only)
 **Method:** `GET`  
