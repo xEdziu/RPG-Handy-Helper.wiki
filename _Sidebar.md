@@ -5,4 +5,7 @@
   * [GameNoteController](GameNoteController)
   * [SchedulerController](SchedulerController)
   * [UserController](UserController)
+  * [CpRedAmmunitionController](AmmunitionController)
+  * [CpRedArmorsController](ArmorsController)
+  * [CpRedClassesController](ClassesController)
  <!--  More controllers will be added here -->
