@@ -16,3 +16,4 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
   - [CpRedAmmunitionController](CpRed/AmmunitionController.md) - Managing ammunition in Cyberpunk Red
   - [CpRedArmorsController](CpRed/ArmorsController.md) - Managing armors in Cyberpunk Red
   - [CpRedClassesController](CpRed/ClassesController.md) - Managing classes in Cyberpunk Red
+  - [CpRedCriticalInjuriesController](CpRed/CriticalInjuriesController.md) - Managing critical injuries in Cyberpunk Red

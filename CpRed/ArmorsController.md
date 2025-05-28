@@ -174,7 +174,7 @@ headers: {
 {
   "message": "Pancerz został dodany",
   "error": 200,
-  "timestamp": "2025-05-25T23:41:19.728+00:00"
+  "timestamp": "2025-05-22T00:00:00.000+00:00"
 }
 ```
 
@@ -201,7 +201,6 @@ headers: {
   availability: "CHEAP",
   description: "New armor."
 }
-}
 ```
 
 #### Response
@@ -209,7 +208,7 @@ headers: {
 {
   "message": "Pancerz został zaktualizowany",
   "error": 200,
-  "timestamp": "2025-05-23T21:16:54.033+00:00"
+  "timestamp": "2025-05-22T00:00:00.000+00:00"
 }
 ```
 

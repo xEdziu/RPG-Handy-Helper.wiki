@@ -9,4 +9,5 @@
     * [AmmunitionController](CpRed/AmmunitionController.md)
     * [ArmorsController](CpRed/ArmorsController.md)
     * [ClassesController](CpRed/ClassesController.md)
+    * [CriticalInjuriesController](CpRed/CriticalInjuriesController.md)
  <!--  More controllers will be added here -->
