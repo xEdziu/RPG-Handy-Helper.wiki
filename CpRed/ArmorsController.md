@@ -67,7 +67,7 @@ headers: {
 
 ### Get All Armors
 **Method:** `GET`  
-**Path:** `/rpgSystems/cpRed/armor/all`
+**Path:** `/rpgSystems/cpRed/armors/all`
 
 #### Response
 ```json
