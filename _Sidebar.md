@@ -11,4 +11,5 @@
     * [ClassesController](CpRed/ClassesController.md)
     * [CriticalInjuriesController](CpRed/CriticalInjuriesController.md)
     * [CyberwaresController](CpRed/CyberwaresController)
+    * [EquipmentsController](CpRed/EquipmentsController.md)
  <!--  More controllers will be added here -->

@@ -22,6 +22,7 @@ All API endpoints are available under the base path `/api/v1`.
 - [CpRedClassesController](CpRed/ClassesController.md) - Classes management
 - [CpRedCriticalInjuriesController](CpRed/CriticalInjuriesController.md) - Critical injuries management
 - [CpRedCyberwaresController](CpRed/CyberwaresController) - Cyberware management
+- [CpRedEquipmentsController](CpRed/EquipmentsController.md) - Equipments management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*
