@@ -12,7 +12,7 @@ Example:
 ```http
 headers: {
   "X-XSRF-TOKEN": "<csrfToken>"
-}
+  }
 ```
 
 ---
