@@ -18,14 +18,14 @@ All API endpoints are available under the base path `/api/v1`.
 
 ### Cyberpunk Red
 #### Manual Controllers
-- [CpRedAmmunitionController](AmmunitionController.md) - Ammunition management
-- [CpRedArmorsController](CpRed/Manual/ArmorsController.md) - Armors management
-- [CpRedClassesController](CpRed/Manual/ClassesController.md) - Classes management
-- [CpRedCriticalInjuriesController](CpRed/Manual/CriticalInjuriesController.md) - Critical injuries management
-- [CpRedCyberwaresController](CpRed/Manual/CyberwaresController.md) - Cyberware management
-- [CpRedEquipmentsController](CpRed/Manual/EquipmentsController.md) - Equipments management
-- [CpRedSKillsController](CpRed/Manual/SkillsController.md) - Skills management
-- [CpRedStatsController](CpRed/Manual/StatsController.md) - Stats management
+- [CpRedAmmunitionController](CpRed/Manual/AmmunitionController) - Ammunition management
+- [CpRedArmorsController](CpRed/Manual/ArmorsController) - Armors management
+- [CpRedClassesController](CpRed/Manual/ClassesController) - Classes management
+- [CpRedCriticalInjuriesController](CpRed/Manual/CriticalInjuriesController) - Critical injuries management
+- [CpRedCyberwaresController](CpRed/Manual/CyberwaresController) - Cyberware management
+- [CpRedEquipmentsController](CpRed/Manual/EquipmentsController) - Equipments management
+- [CpRedSKillsController](CpRed/Manual/SkillsController) - Skills management
+- [CpRedStatsController](CpRed/Manual/StatsController) - Stats management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*
