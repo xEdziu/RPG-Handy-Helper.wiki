@@ -19,12 +19,12 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                              | Description                                                           |
-|-------------|---------------------------------------------------|-----------------------------------------------------------------------|
-| GET         | `/rpgSystems/cpRed/criticalInjuries/all`                   | Returns basic info about all available critical injuries              |
-| GET        | `/rpgSystems/cpRed/criticalInjuries/{injuryId}`             | Returns detailed information about a specific critical injury by ID   |
-| GET        | `/admin/rpgSystems/cpRed/criticalInjuries/all`             | Returns a full list of all critical injuries with administrative data |
-| POST        | `/admin/rpgSystems/cpRed/criticalInjuries/add`             | Adds a new critical injury type to the system                         |
+| HTTP Method | Path                                                         | Description                                                           |
+|-------------|--------------------------------------------------------------|-----------------------------------------------------------------------|
+| GET         | `/rpgSystems/cpRed/criticalInjuries/all`                     | Returns basic info about all available critical injuries              |
+| GET         | `/rpgSystems/cpRed/criticalInjuries/{injuryId}`              | Returns detailed information about a specific critical injury by ID   |
+| GET         | `/admin/rpgSystems/cpRed/criticalInjuries/all`               | Returns a full list of all critical injuries with administrative data |
+| POST        | `/admin/rpgSystems/cpRed/criticalInjuries/add`               | Adds a new critical injury type to the system                         |
 | PUT         | `/admin/rpgSystems/cpRed/criticalInjuries/update/{injuryId}` | Update critical injury data                                           |
 
 

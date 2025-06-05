@@ -22,8 +22,8 @@ headers: {
 | HTTP Method | Path                                                 | Description                                                     |
 |-------------|------------------------------------------------------|-----------------------------------------------------------------|
 | GET         | `/rpgSystems/cpRed/cpRed/stats/all`                  | Returns basic info about all available stats                    |
-| GET        | `/rpgSystems/cpRed/stats/{statId}`                   | Returns detailed information about a specific stat by ID        |
-| GET        | `/admin/rpgSystems/cpRed/stats/all`                  | Returns a full list of all stats types with administrative data |
+| GET         | `/rpgSystems/cpRed/stats/{statId}`                   | Returns detailed information about a specific stat by ID        |
+| GET         | `/admin/rpgSystems/cpRed/stats/all`                  | Returns a full list of all stats types with administrative data |
 | POST        | `/admin/rpgSystems/cpRed/stats/add`                  | Adds a new stat type to the system                              |
 | PUT         | `/admin/rpgSystems/cpRed/stats/changeable/{skillId}` | Change indicator                                                |
 | PUT         | `/admin/rpgSystems/cpRed/stats/update/{skillId}`     | Update stat data                                                |

@@ -19,12 +19,12 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                              | Description                                                          |
-|-------------|---------------------------------------------------|----------------------------------------------------------------------|
-| GET         | `/rpgSystems/cpRed/cyberwares/all`                    | Returns basic info about all available cyberwares                    |
-| GET        | `/rpgSystems/cpRed/cyberwares/{cyberwareId}`              | Returns detailed information about a specific cyberware by ID        |
-| GET        | `/admin/rpgSystems/cpRed/cyberwares/all`              | Returns a full list of all cyberwares types with administrative data |
-| POST        | `/admin/rpgSystems/cpRed/cyberwares/add`              | Adds a new cyberware type to the system                              |
+| HTTP Method | Path                                                      | Description                                                          |
+|-------------|-----------------------------------------------------------|----------------------------------------------------------------------|
+| GET         | `/rpgSystems/cpRed/cyberwares/all`                        | Returns basic info about all available cyberwares                    |
+| GET         | `/rpgSystems/cpRed/cyberwares/{cyberwareId}`              | Returns detailed information about a specific cyberware by ID        |
+| GET         | `/admin/rpgSystems/cpRed/cyberwares/all`                  | Returns a full list of all cyberwares types with administrative data |
+| POST        | `/admin/rpgSystems/cpRed/cyberwares/add`                  | Adds a new cyberware type to the system                              |
 | PUT         | `/admin/rpgSystems/cpRed/cyberwares/update/{cyberwareId}` | Update cyberware data                                                |
 
 

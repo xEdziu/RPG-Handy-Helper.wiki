@@ -19,20 +19,20 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                  | Description                                        |
-|-------------|---------------------------------------|----------------------------------------------------|
-| POST        | `/create`                             | Creates a new scheduler                            |
-| GET         | `/forGame/{gameId}`                   | Gets schedulers for a specific game                |
-| GET         | `/{schedulerId}`                      | Gets a scheduler by ID                             |
-| PUT         | `/edit`                               | Edits an existing scheduler                        |
-| DELETE      | `/delete/{schedulerId}`               | Deletes a scheduler                                |
-| PUT         | `/setFinalDecision`                   | Sets the final decision for a scheduler            |
-| GET         | `/suggestedSlots/{schedulerId}`       | Returns suggested time slots for the scheduler     |
-| POST        | `/sendFinalDecisionMails/{schedulerId}` | Sends email confirmation with final decision     |
-| POST        | `/submitAvailability`                 | Submits availability for a scheduler               |
-| PUT         | `/editAvailability`                   | Edits previously submitted availability            |
-| GET         | `/availability/{schedulerId}`         | Gets current user's submitted availability         |
-| GET         | `/availability/{schedulerId}/all`     | Gets all user's submitted availability             |
+| HTTP Method | Path                                    | Description                                    |
+|-------------|-----------------------------------------|------------------------------------------------|
+| POST        | `/create`                               | Creates a new scheduler                        |
+| GET         | `/forGame/{gameId}`                     | Gets schedulers for a specific game            |
+| GET         | `/{schedulerId}`                        | Gets a scheduler by ID                         |
+| PUT         | `/edit`                                 | Edits an existing scheduler                    |
+| DELETE      | `/delete/{schedulerId}`                 | Deletes a scheduler                            |
+| PUT         | `/setFinalDecision`                     | Sets the final decision for a scheduler        |
+| GET         | `/suggestedSlots/{schedulerId}`         | Returns suggested time slots for the scheduler |
+| POST        | `/sendFinalDecisionMails/{schedulerId}` | Sends email confirmation with final decision   |
+| POST        | `/submitAvailability`                   | Submits availability for a scheduler           |
+| PUT         | `/editAvailability`                     | Edits previously submitted availability        |
+| GET         | `/availability/{schedulerId}`           | Gets current user's submitted availability     |
+| GET         | `/availability/{schedulerId}/all`       | Gets all user's submitted availability         |
 
 ---
 

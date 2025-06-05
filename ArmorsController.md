@@ -22,8 +22,8 @@ headers: {
 | HTTP Method | Path                                              | Description                                                      |
 |-------------|---------------------------------------------------|------------------------------------------------------------------|
 | GET         | `/rpgSystems/cpRed/armors/all`                    | Returns basic info about all available armors                    |
-| GET        | `/rpgSystems/cpRed/armors/{armorId}`              | Returns detailed information about a specific armor by ID        |
-| GET        | `/admin/rpgSystems/cpRed/armors/all`              | Returns a full list of all armors types with administrative data |
+| GET         | `/rpgSystems/cpRed/armors/{armorId}`              | Returns detailed information about a specific armor by ID        |
+| GET         | `/admin/rpgSystems/cpRed/armors/all`              | Returns a full list of all armors types with administrative data |
 | POST        | `/admin/rpgSystems/cpRed/armors/add`              | Adds a new armor type to the system                              |
 | PUT         | `/admin/rpgSystems/cpRed/armors/update/{armorId}` | Update armor data                                                |
 

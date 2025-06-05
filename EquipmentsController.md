@@ -22,8 +22,8 @@ headers: {
 | HTTP Method | Path                                                      | Description                                                          |
 |-------------|-----------------------------------------------------------|----------------------------------------------------------------------|
 | GET         | `/rpgSystems/cpRed/equipments/all`                        | Returns basic info about all available equipments                    |
-| GET        | `/rpgSystems/cpRed/equipments/{equipmentId}`              | Returns detailed information about a specific equipment by ID        |
-| GET        | `/admin/rpgSystems/cpRed/equipments/all`                  | Returns a full list of all equipments types with administrative data |
+| GET         | `/rpgSystems/cpRed/equipments/{equipmentId}`              | Returns detailed information about a specific equipment by ID        |
+| GET         | `/admin/rpgSystems/cpRed/equipments/all`                  | Returns a full list of all equipments types with administrative data |
 | POST        | `/admin/rpgSystems/cpRed/equipments/add`                  | Adds a new equipment type to the system                              |
 | PUT         | `/admin/rpgSystems/cpRed/equipments/update/{equipmentId}` | Update equipment data                                                |
 
@@ -176,10 +176,10 @@ headers: {
 #### Request
 ```json
 {
-  name: "new item",
-  price: 130,
-  availability: "CHEAP",
-  description: "Better item"
+  "name": "new item",
+  "price": 130,
+  "availability": "CHEAP",
+  "description": "Better item"
 }
 ```
 

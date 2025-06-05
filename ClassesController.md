@@ -22,8 +22,8 @@ headers: {
 | HTTP Method | Path                                               | Description                                                       |
 |-------------|----------------------------------------------------|-------------------------------------------------------------------|
 | GET         | `/rpgSystems/cpRed/classes/all`                    | Returns basic info about all available classes                    |
-| GET        | `/rpgSystems/cpRed/classes/{clasId}`               | Returns detailed information about a specific class by ID         |
-| GET        | `/admin/rpgSystems/cpRed/classes/all`              | Returns a full list of all classes types with administrative data |
+| GET         | `/rpgSystems/cpRed/classes/{clasId}`               | Returns detailed information about a specific class by ID         |
+| GET         | `/admin/rpgSystems/cpRed/classes/all`              | Returns a full list of all classes types with administrative data |
 | POST        | `/admin/rpgSystems/cpRed/classes/add`              | Adds a new class type to the system                               |
 | PUT         | `/admin/rpgSystems/cpRed/classes/update/{classId}` | Update class data                                                 |
 

@@ -19,13 +19,13 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                        | Description                                                       |
-|-------------|---------------------------------------------|-------------------------------------------------------------------|
-| GET         | `/rpgSystems/cpRed/cpRed/skills/all`        | Returns basic info about all available skills                  |
-| GET        | `/rpgSystems/cpRed/skills/{skillId}`     | Returns detailed information about a specific skill by ID      |
-| GET        | `/admin/rpgSystems/cpRed/skills/all`        | Returns a full list of all skills types with administrative data |
-| POST        | `/admin/rpgSystems/cpRed/skills/add`        | Adds a new skill type to the system                            |
-| PUT         | `/admin/rpgSystems/cpRed/skills/update/{skilltId}` | Update skill data                                              |
+| HTTP Method | Path                                               | Description                                                      |
+|-------------|----------------------------------------------------|------------------------------------------------------------------|
+| GET         | `/rpgSystems/cpRed/cpRed/skills/all`               | Returns basic info about all available skills                    |
+| GET         | `/rpgSystems/cpRed/skills/{skillId}`               | Returns detailed information about a specific skill by ID        |
+| GET         | `/admin/rpgSystems/cpRed/skills/all`               | Returns a full list of all skills types with administrative data |
+| POST        | `/admin/rpgSystems/cpRed/skills/add`               | Adds a new skill type to the system                              |
+| PUT         | `/admin/rpgSystems/cpRed/skills/update/{skilltId}` | Update skill data                                                |
 
 
 ---
