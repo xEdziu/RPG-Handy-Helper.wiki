@@ -18,7 +18,7 @@ All API endpoints are available under the base path `/api/v1`.
 
 ### Cyberpunk Red
 #### Manual Controllers
-- [CpRedAmmunitionController](CpRed/Manual/AmmunitionController.md) - Ammunition management
+- [CpRedAmmunitionController](AmmunitionController.md) - Ammunition management
 - [CpRedArmorsController](CpRed/Manual/ArmorsController.md) - Armors management
 - [CpRedClassesController](CpRed/Manual/ClassesController.md) - Classes management
 - [CpRedCriticalInjuriesController](CpRed/Manual/CriticalInjuriesController.md) - Critical injuries management
