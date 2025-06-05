@@ -5,7 +5,7 @@
   * [GameNoteController](GameNoteController)
   * [SchedulerController](SchedulerController)
   * [UserController](UserController)
-  * [Cyberpunk Red](CpRed)
+  ## Cyberpunk Red
     * [Manual Controllers](CpRed/Manual)
       * [AmmunitionController](CpRed/Manual/AmmunitionController.md)
       * [ArmorsController](CpRed/Manual/ArmorsController.md)
