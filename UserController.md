@@ -4,7 +4,7 @@ This page contains documentation for the `UserController` class, which handles a
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.user`  
+**Package:** `dev.goral.rpghandyhelper.user`  
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  

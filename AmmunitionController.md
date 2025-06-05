@@ -4,12 +4,12 @@ This page contains documentation for the `CpRedAmmunitionController` class, whic
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.ammunition`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.ammunition`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
 Example:
-```http
+```
 headers: {
   "X-XSRF-TOKEN": "<csrfToken>"
 }

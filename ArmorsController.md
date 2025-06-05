@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedArmorsController` class, which ha
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.armors`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.armors`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -160,12 +160,12 @@ headers: {
 #### Request
 ```json
 {
-  type: "KEVLAR",
-  armorPoints: 5,
-  penalty: 1,
-  price: 100,
-  availability: "CHEAP",
-  description: "A lightweight armor made of Kevlar, providing decent protection against small arms fire."
+  "type": "KEVLAR",
+  "armorPoints": 5,
+  "penalty": 1,
+  "price": 100,
+  "availability": "CHEAP",
+  "description": "A lightweight armor made of Kevlar, providing decent protection against small arms fire."
 }
 ```
 
@@ -194,12 +194,12 @@ headers: {
 #### Request
 ```json
 {
-  type: "KEVLAR",
-  armorPoints: 6,
-  penalty: 1,
-  price: 120,
-  availability: "CHEAP",
-  description: "New armor."
+  "type": "KEVLAR",
+  "armorPoints": 6,
+  "penalty": 1,
+  "price": 120,
+  "availability": "CHEAP",
+  "description": "New armor."
 }
 ```
 

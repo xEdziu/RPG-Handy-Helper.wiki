@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedClassesController` class, which h
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.classes`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.classes`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -127,8 +127,8 @@ headers: {
 #### Request
 ```json
 {
-  name: "Kowal",
-  description: "Kuje przedmioty"
+  "name": "Kowal",
+  "description": "Kuje przedmioty"
 }
 ```
 
@@ -157,8 +157,8 @@ headers: {
 #### Request
 ```json
 {
-  name: "Nowy Kowal",
-  description: "Kuje lepsze przedmioty"
+  "name": "Nowy Kowal",
+  "description": "Kuje lepsze przedmioty"
 }
 ```
 

@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedSkillsController`, which manages 
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.stats`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.stats`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -136,10 +136,10 @@ headers: {
 #### Request
 ```json
 {
-  name: "Inteligencja",
-  tag: "INT",
-  changeable: true,
-  description: "Określa ogólną sprawność rozumowania. Według zasad to nie tylko czysta inteligencja, lecz także spryt, wiedza, spostrzegawczość i zdolność uczenia się"
+  "name": "Inteligencja",
+  "tag": "INT",
+  "changeable": true,
+  "description": "Określa ogólną sprawność rozumowania. Według zasad to nie tylko czysta inteligencja, lecz także spryt, wiedza, spostrzegawczość i zdolność uczenia się"
 }
 ```
 
@@ -188,8 +188,8 @@ headers: {
 #### Request
 ```json
 {
-  tag: "INT",
-  description: "Inny opis"
+  "tag": "INT",
+  "description": "Inny opis"
 }
 
 ```

@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedSkillsController`, which manages 
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.skills`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.skills`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -143,10 +143,10 @@ headers: {
 #### Request
 ```json
 {
-  name: "Broń długa",
-  description: "Broń długa to rodzaj broni, która jest przeznaczona do strzelania z większej odległości. W przeciwieństwie do broni krótkiej, broń długa ma dłuższy lufę i zazwyczaj jest używana przez snajperów lub myśliwych. Broń długa może być używana zarówno do celów sportowych, jak i myśliwskich.",
-  connectedStatId: 1,
-  category: "RANGED_WEAPON"
+  "name": "Broń długa",
+  "description": "Broń długa to rodzaj broni, która jest przeznaczona do strzelania z większej odległości. W przeciwieństwie do broni krótkiej, broń długa ma dłuższy lufę i zazwyczaj jest używana przez snajperów lub myśliwych. Broń długa może być używana zarówno do celów sportowych, jak i myśliwskich.",
+  "connectedStatId": 1,
+  "category": "RANGED_WEAPON"
 
 }
 ```
@@ -176,10 +176,10 @@ headers: {
 #### Request
 ```json
 {
-  name: "Broń długa zmodyfikowana 2",
-  description: "Inny opis",
-  connectedStatId: 1,
-  category: "BODY"
+  "name": "Broń długa zmodyfikowana 2",
+  "description": "Inny opis",
+  "connectedStatId": 1,
+  "category": "BODY"
 }
 ```
 

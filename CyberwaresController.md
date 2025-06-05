@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedCyberwaresController`, which mana
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.cyberwares`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.cyberwares`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -164,15 +164,15 @@ headers: {
 #### Request
 ```json
 {
-  name: "smart eye",
-  mountPlace: "CYBEROPTIC",
-  requirements: "none",
-  humanityLoss: "3 (2K6)",
-  size: 10,
-  installationPlace: "MALL",
-  price: 1000,
-  availability: "CHEAP",
-  description: "smart eye with laser"
+  "name": "smart eye",
+  "mountPlace": "CYBEROPTIC",
+  "requirements": "none",
+  "humanityLoss": "3 (2K6)",
+  "size": 10,
+  "installationPlace": "MALL",
+  "price": 1000,
+  "availability": "CHEAP",
+  "description": "smart eye with laser"
 }
 ```
 
@@ -201,15 +201,15 @@ headers: {
 #### Request
 ```json
 {
-  name: "CYBEROPTIC",
-  mountPlace: "CYBEROPTIC",
-  requirements: "none",
-  humanityLoss: "2 (2K6)",
-  size: 2,
-  installationPlace: "CLINIC",
-  price: 1500,
-  availability: "CHEAP",
-  description: "smart eye with laser, but better"
+  "name": "CYBEROPTIC",
+  "mountPlace": "CYBEROPTIC",
+  "requirements": "none",
+  "humanityLoss": "2 (2K6)",
+  "size": 2,
+  "installationPlace": "CLINIC",
+  "price": 1500,
+  "availability": "CHEAP",
+  "description": "smart eye with laser, but better"
 }
 ```
 

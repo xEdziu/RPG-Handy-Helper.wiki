@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedCriticalInjuriesController` class
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.criticalInjuries`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.criticalInjuries`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -145,12 +145,12 @@ headers: {
 #### Request
 ```json
 {
-  rollValue: 3,
-  injuryPlace: "HEAD",
-  name: "Critical Hit",
-  effects: "Critical damage",
-  patching: "None",
-  treating: "None"
+  "rollValue": 3,
+  "injuryPlace": "HEAD",
+  "name": "Critical Hit",
+  "effects": "Critical damage",
+  "patching": "None",
+  "treating": "None"
 }
 ```
 
@@ -179,12 +179,12 @@ headers: {
 #### Request
 ```json
 {
-  rollValue: 2,
-  injuryPlace: "HEAD",
-  name: "Critical Hit 2.0",
-  effects: "Critical damage",
-  patching: "yes",
-  treating: "None"
+  "rollValue": 2,
+  "injuryPlace": "HEAD",
+  "name": "Critical Hit 2.0",
+  "effects": "Critical damage",
+  "patching": "yes",
+  "treating": "None"
 }
 ```
 

@@ -4,7 +4,7 @@ This page contains documentation for the `CpRedEquipmentsController`, which mana
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
-**Package:** `dev.goral.rpgmanager.rpgSystems.cpRed.manual.equipments`
+**Package:** `dev.goral.rpghandyhelper.rpgSystems.cpRed.manual.equipments`
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  
@@ -144,10 +144,10 @@ headers: {
 #### Request
 ```json
 {
-  name: "item",
-  price: 100,
-  availability: "CHEAP",
-  description: "A cheap item"
+  "name": "item",
+  "price": 100,
+  "availability": "CHEAP",
+  "description": "A cheap item"
 }
 ```
 
