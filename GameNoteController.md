@@ -4,7 +4,7 @@ This page contains documentation for the `GameNoteController` class, which handl
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized/gameNotes`  
-**Package:** `dev.goral.rpgmanager.notes`  
+**Package:** `dev.goral.rpghandyhelper.notes`  
 
 ## Authentication  
 All requests to this controller require an XSRF token to be included in the headers.  

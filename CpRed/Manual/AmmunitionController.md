@@ -19,13 +19,13 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                              | Description                                       |
-|-------------|-----------------------------------|---------------------------------------------------|
-| GET         | `/rpgSystems/cpRed/ammunition/all`                           | Returns basic info about all available ammunition |
-| GET        | `/rpgSystems/cpRed/ammunition/{ammunitionId}`                    | Returns detailed information about a specific ammunition by ID     |
-| GET        | `/admin/rpgSystems/cpRed/ammunition/all`          | Returns a full list of all ammunition types with administrative data       |
-| POST        | `/admin/rpgSystems/cpRed/ammunition/add`                    | Adds a new ammunition type to the system                      |
-| PUT         | `/admin/rpgSystems/cpRed/ammunition/update/{ammunitionId}`                     | Update ammunition data                            |
+| HTTP Method | Path                                                       | Description                                                          |
+|-------------|------------------------------------------------------------|----------------------------------------------------------------------|
+| GET         | `/rpgSystems/cpRed/ammunition/all`                         | Returns basic info about all available ammunition                    |
+| GET         | `/rpgSystems/cpRed/ammunition/{ammunitionId}`              | Returns detailed information about a specific ammunition by ID       |
+| GET         | `/admin/rpgSystems/cpRed/ammunition/all`                   | Returns a full list of all ammunition types with administrative data |
+| POST        | `/admin/rpgSystems/cpRed/ammunition/add`                   | Adds a new ammunition type to the system                             |
+| PUT         | `/admin/rpgSystems/cpRed/ammunition/update/{ammunitionId}` | Update ammunition data                                               |
 
 
 ---
