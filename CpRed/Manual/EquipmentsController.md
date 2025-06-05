@@ -62,7 +62,6 @@ headers: {
 #### Response
 ```json
 {
-{
   "equipments": [
     {
       "name": "item",

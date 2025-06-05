@@ -14,4 +14,5 @@
       * [CyberwaresController](CpRed/Manual/CyberwaresController)
       * [EquipmentsController](CpRed/Manual/EquipmentsController.md)
       * [SkillsController](CpRed/Manual/SkillsController.md)
+      * [StatsController](CpRed/Manual/StatsController.md)
  <!--  More controllers will be added here -->

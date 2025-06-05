@@ -25,6 +25,7 @@ All API endpoints are available under the base path `/api/v1`.
 - [CpRedCyberwaresController](CpRed/Manual/CyberwaresController.md) - Cyberware management
 - [CpRedEquipmentsController](CpRed/Manual/EquipmentsController.md) - Equipments management
 - [CpRedSKillsController](CpRed/Manual/SkillsController.md) - Skills management
+- [CpRedStatsController](CpRed/Manual/StatsController.md) - Stats management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*

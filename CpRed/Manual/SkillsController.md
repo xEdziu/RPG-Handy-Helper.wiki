@@ -54,6 +54,7 @@ headers: {
 
 #### Response
 ```json
+{
  "skills": [
 {
 "category": "FIGHTING",
