@@ -7,12 +7,12 @@
     * [UserController](UserController)
     ## Cyberpunk Red
     ### Manual Controllers
-    * [AmmunitionController](CpRed/Manual/AmmunitionController.md)
-    * [ArmorsController](CpRed/Manual/ArmorsController.md)
-    * [ClassesController](CpRed/Manual/ClassesController.md)
-    * [CriticalInjuriesController](CpRed/Manual/CriticalInjuriesController.md)
-    * [CyberwaresController](CpRed/Manual/CyberwaresController)
-    * [EquipmentsController](CpRed/Manual/EquipmentsController.md)
-    * [SkillsController](CpRed/Manual/SkillsController.md)
-    * [StatsController](CpRed/Manual/StatsController.md)
+    * [AmmunitionController](AmmunitionController)
+    * [ArmorsController](ArmorsController)
+    * [ClassesController](ClassesController)
+    * [CriticalInjuriesController](CriticalInjuriesController)
+    * [CyberwaresController](CyberwaresController)
+    * [EquipmentsController](EquipmentsController)
+    * [SkillsController](SkillsController)
+    * [StatsController](StatsController)
  <!--  More controllers will be added here -->
