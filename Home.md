@@ -14,12 +14,12 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
   - [SchedulerController](SchedulerController) - Managing schedulers for games
   - [UserController](UserController) - Managing users
   ### Cyberpunk Red
-    - Manual Controllers
-      - [CpRedAmmunitionController](CpRed/Manual/AmmunitionController.md) - Managing ammunition
-      - [CpRedArmorsController](CpRed/Manual/ArmorsController.md) - Managing armors
-      - [CpRedClassesController](CpRed/Manual/ClassesController.md) - Managing classes
-      - [CpRedCriticalInjuriesController](CpRed/Manual/CriticalInjuriesController.md) - Managing critical injuries
-      - [CpRedCyberwaresController](CpRed/Manual/CyberwaresController.md) - Managing cyberwares
-      - [CpRedEquipmentsController](CpRed/Manual/EquipmentsController.md) - Managing equipments
-      - [CpRedSKillsController](CpRed/Manual/SkillsController.md) - Managing skills
-      - [CpRedStatsController](CpRed/Manual/StatsController.md) - Managing stats
+    #### Manual Controllers
+    - [CpRedAmmunitionController](CpRed/Manual/AmmunitionController.md) - Managing ammunition
+    - [CpRedArmorsController](CpRed/Manual/ArmorsController.md) - Managing armors
+    - [CpRedClassesController](CpRed/Manual/ClassesController.md) - Managing classes
+    - [CpRedCriticalInjuriesController](CpRed/Manual/CriticalInjuriesController.md) - Managing critical injuries
+    - [CpRedCyberwaresController](CpRed/Manual/CyberwaresController.md) - Managing cyberwares
+    - [CpRedEquipmentsController](CpRed/Manual/EquipmentsController.md) - Managing equipments
+    - [CpRedSKillsController](CpRed/Manual/SkillsController.md) - Managing skills
+    - [CpRedStatsController](CpRed/Manual/StatsController.md) - Managing stats
