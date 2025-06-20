@@ -1,6 +1,6 @@
-# CpRedSkillsController
+# CpRedStatsController
 
-This page contains documentation for the `CpRedSkillsController`, which manages stats in the Cyberpunk Red RPG system.
+This page contains documentation for the `CpRedStatsController`, which manages stats in the Cyberpunk Red RPG system.
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  
@@ -25,8 +25,8 @@ headers: {
 | GET         | `/rpgSystems/cpRed/stats/{statId}`                   | Returns detailed information about a specific stat by ID        |
 | GET         | `/admin/rpgSystems/cpRed/stats/all`                  | Returns a full list of all stats types with administrative data |
 | POST        | `/admin/rpgSystems/cpRed/stats/add`                  | Adds a new stat type to the system                              |
-| PUT         | `/admin/rpgSystems/cpRed/stats/changeable/{skillId}` | Change indicator                                                |
-| PUT         | `/admin/rpgSystems/cpRed/stats/update/{skillId}`     | Update stat data                                                |
+| PUT         | `/admin/rpgSystems/cpRed/stats/changeable/{statId}` | Change indicator                                                |
+| PUT         | `/admin/rpgSystems/cpRed/stats/update/{statId}`     | Update stat data                                                |
 
 
 ---
@@ -45,7 +45,7 @@ headers: {
 - **error** (Integer): HTTP status code.
 - **timestamp** (String): Time the response was generated.
 - **stat** (Object): A single stat object (if applicable).
-- **skillList** (Array): List of stats (if applicable).
+- **statList** (Array): List of stats (if applicable).
 
 ## Endpoint Details
 
@@ -162,7 +162,7 @@ headers: {
 ---
 ### Change Changeable Indicator
 **Method:** `PUT`  
-**Path:** `/admin/rpgSystems/cpRed/stats/changeable/{skillId}`
+**Path:** `/admin/rpgSystems/cpRed/stats/changeable/{statId}`
 #### Response
 ```json
 {

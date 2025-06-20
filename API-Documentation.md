@@ -26,6 +26,7 @@ All API endpoints are available under the base path `/api/v1`.
 - [EquipmentsController](EquipmentsController) - Equipments management
 - [SKillsController](SkillsController) - Skills management
 - [StatsController](StatsController) - Stats management
+- [WeaponsController](WeaponsController) - Weapons management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*

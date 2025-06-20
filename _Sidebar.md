@@ -15,4 +15,5 @@
     * [EquipmentsController](EquipmentsController)
     * [SkillsController](SkillsController)
     * [StatsController](StatsController)
+    * [WeaponsController](WeaponsController)
  <!--  More controllers will be added here -->
