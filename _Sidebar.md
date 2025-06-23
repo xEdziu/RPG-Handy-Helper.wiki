@@ -8,6 +8,7 @@
     * [ForgotPasswordController](ForgotPasswordController)
     * [RegisterController](RegisterController)
     * [RpgSystemsController](RpgSystemsController)
+    * [GameController](GameController)
     ## Cyberpunk Red
     ### Manual Controllers
     * [AmmunitionController](AmmunitionController)
