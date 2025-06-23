@@ -5,6 +5,9 @@
     * [GameNoteController](GameNoteController)
     * [SchedulerController](SchedulerController)
     * [UserController](UserController)
+    * [ForgotPasswordController](ForgotPasswordController)
+    * [RegisterController](RegisterController)
+    * [RpgSystemsController](RpgSystemsController)
     ## Cyberpunk Red
     ### Manual Controllers
     * [AmmunitionController](AmmunitionController)

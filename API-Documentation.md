@@ -16,6 +16,15 @@ All API endpoints are available under the base path `/api/v1`.
 ### User
 - [UserController](UserController) - User management
 
+### Forgot Password
+- [ForgotPasswordController](ForgotPasswordController) - Forgot password function management
+  
+### Register
+- [RegisterController](RegisterController) - Register function management
+
+### Rpg Systems
+- [RpgSystemsController](RpgSystemsController) - Rpg systems management
+
 ### Cyberpunk Red
 #### Manual Controllers
 - [AmmunitionController](AmmunitionController) - Ammunition management

@@ -45,48 +45,43 @@ headers: {
 - **gameNote** (Object): A single note object (if applicable).
 - **gameNotes** (Array): List of notes (if applicable).
 
-### GameNote Sample Object (View DTO)
+---
+
+## Example Game Note Object
 
 ```json
 {
-  "title": "Moja notatka",
-  "content": "Zawartość notatki",
-  "createdAt": "2025-05-22T12:00:00.000+00:00",
-  "updatedAt": "2025-05-22T12:00:00.000+00:00"
+  "id": 1,
+  "gameId": 1,
+  "userId": 1,
+  "title": "title",
+  "content": "content",
+  "createdAt": "...",
+  "lastModifiedAt": "..."
 }
 ```
 
 ---
 
-## Detailed Endpoints
+## Endpoint Details
 
 ### Add Game Note
 **Method:** `POST`  
 **Path:** `/add`
-
-#### Request
-```json
-{
-  "gameId": 1,
-  "userId": 2,
-  "title": "Moja pierwsza notatka",
-  "content": "Treść notatki do kampanii."
-}
-```
 
 #### Response
 ```json
 {
   "message": "Notatka została dodana",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: Missing or invalid fields in the request body.
-- `403 Forbidden`: User does not have permission to add notes for another user.
-- `404 Not Found`: Game or user with the specified ID does not exist.
+- `400 Bad Request`: Missing fields, empty title/content, or duplicate title.
+- `403 Forbidden`: User not authorized to add notes for another user or game is inactive.
+- `404 Not Found`: Game or user does not exist.
 
 ---
 
@@ -97,22 +92,15 @@ headers: {
 #### Response
 ```json
 {
+  "gameNotes": [ { ... } ],
   "message": "Notatki zostały pobrane",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00",
-  "gameNotes": [
-    {
-      "title": "Moja notatka",
-      "content": "Zawartość notatki",
-      "createdAt": "...",
-      "updatedAt": "..."
-    }
-  ]
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: User is not authenticated.
+- `401 Unauthorized`: User is not authenticated.
 
 ---
 
@@ -125,20 +113,14 @@ headers: {
 {
   "message": "Notatka została pobrana",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00",
-  "gameNote": {
-    "title": "Moja notatka",
-    "content": "Zawartość notatki",
-    "createdAt": "...",
-    "updatedAt": "..."
-  }
+  "gameNote": { ... },
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: User is not authenticated.
-- `403 Forbidden`: User does not have permission to access the note.
-- `404 Not Found`: Note with the specified ID does not exist.
+- `403 Forbidden`: User not authorized to access this note.
+- `404 Not Found`: Note or associated game does not exist.
 
 ---
 
@@ -151,22 +133,14 @@ headers: {
 {
   "message": "Notatki zostały pobrane",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00",
-  "gameNotes": [
-    {
-      "title": "Moja notatka",
-      "content": "Zawartość notatki",
-      "createdAt": "...",
-      "updatedAt": "..."
-    }
-  ]
+  "gameNotes": [ { ... } ],
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: User is not authenticated.
-- `403 Forbidden`: User does not have permission to access notes for the game.
-- `404 Not Found`: Game with the specified ID does not exist.
+- `403 Forbidden`: User does not have access to the game.
+- `404 Not Found`: Game does not exist.
 
 ---
 
@@ -174,29 +148,19 @@ headers: {
 **Method:** `PUT`  
 **Path:** `/update/{gameNoteId}`
 
-#### Request
-```json
-{
-  "gameId": 1,
-  "userId": 2,
-  "title": "Zaktualizowany tytuł",
-  "content": "Zmieniona treść notatki."
-}
-```
-
 #### Response
 ```json
 {
   "message": "Notatka została zaktualizowana",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: Missing or invalid fields in the request body.
-- `403 Forbidden`: User does not have permission to update the note.
-- `404 Not Found`: Note, game, or user with the specified ID does not exist.
+- `400 Bad Request`: Missing or invalid fields.
+- `403 Forbidden`: User not authorized to update the note.
+- `404 Not Found`: Note, game, or user does not exist.
 
 ---
 
@@ -209,18 +173,18 @@ headers: {
 {
   "message": "Notatka została usunięta",
   "error": 200,
-  "timestamp": "2025-05-22T12:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
 #### Possible Errors
-- `400 Bad Request`: User is not authenticated.
-- `403 Forbidden`: User does not have permission to delete the note.
-- `404 Not Found`: Note with the specified ID does not exist.
+- `403 Forbidden`: User not authorized to delete the note.
+- `404 Not Found`: Note does not exist.
 
 ---
 
 ## Common Troubleshooting Tips
+
 - **Missing XSRF Token**: Ensure the `X-XSRF-TOKEN` header is included in every request.
 - **Invalid Fields**: Double-check the request body for missing or invalid fields.
-- **Permission Issues**: Verify that the user has the necessary permissions for the requested operation.
+- **Permission Issues**: Verify that the user is the owner of the note and the game is accessible.
