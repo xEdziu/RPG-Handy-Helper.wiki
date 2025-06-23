@@ -17,4 +17,6 @@
     * [StatsController](StatsController)
     * [WeaponsController](WeaponsController)
     * [WeaponModsController](WeaponModsController)
+    ### Character Controllers
+    * [CharacterAmmunitionController](CharacterAmmunitionController)
  <!--  More controllers will be added here -->

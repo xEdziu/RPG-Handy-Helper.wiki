@@ -24,3 +24,5 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
     - [CpRedSkillsController](SkillsController) - Managing skills
     - [CpRedStatsController](StatsController) - Managing stats
     - [CpRedWeaponsController](WeaponsController) - Managing weapons
+    #### Character Controllers
+- [CharacterAmmunitionController](CharacterAmmunitionController) - Managing character ammunition
