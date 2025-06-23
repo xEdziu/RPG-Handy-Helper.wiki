@@ -72,7 +72,7 @@ headers: {
   ],
   "message": "Wyposażenie zostało pobrane.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -97,7 +97,7 @@ headers: {
   },
   "message": "Pobrano przedmiot.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -126,7 +126,7 @@ headers: {
   ],
   "message": "Wyposażenie zostało pobrane.",
   "error": 200,
-  "timestamp":  "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -156,7 +156,7 @@ headers: {
 {
   "message": "Przedmiot item został dodany",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -188,7 +188,7 @@ headers: {
 {
   "message": "Przedmiot został zaktualizowany.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

@@ -69,7 +69,7 @@ headers: {
   ],
   "message": "Pobrano wszystkie rodzaje ran krytycznych.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -96,7 +96,7 @@ headers: {
   },
   "message": "Pobrano rany krytyczne o id 1",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -127,7 +127,7 @@ headers: {
   ],
   "message": "Pobrano wszystkie rany krytyczne.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -159,7 +159,7 @@ headers: {
 {
   "message": "Rany krytyczne zostały dodane.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -193,7 +193,7 @@ headers: {
 {
   "message": "Rany krytyczne zostały zaktualizowane.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

@@ -59,7 +59,7 @@ headers: {
   ],
   "message": "Pobrano klasy",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -82,7 +82,7 @@ headers: {
     "name": "Kowal",
     "description": "Kuje przedmioty"
   },
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -109,7 +109,7 @@ headers: {
   ],
   "message": "Pobrano klasy",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -137,7 +137,7 @@ headers: {
 {
   "message": "Klasa Kowal została dodana",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -167,7 +167,7 @@ headers: {
 {
   "message": "Klasa Nowy Kowal została zaktualizowana",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

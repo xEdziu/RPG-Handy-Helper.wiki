@@ -56,7 +56,7 @@ headers: {
 {
   "message": "Amunicje postaci pobrane pomyślnie",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00",
+  "timestamp": "...",
   "characterAmmunition": [
     {
       "id": 1,
@@ -97,7 +97,7 @@ headers: {
 {
   "message": "Amunicja została dodana do postaci",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -128,7 +128,7 @@ headers: {
 {
   "message": "Amunicja postaci została pomyślnie zmodyfikowana",
   "error": 200,
-  "timestamp": "2025-05-23T21:16:54.033+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -149,7 +149,7 @@ headers: {
 {
   "message": "Amunicja postaci została pomyślnie usunięta",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -170,7 +170,7 @@ headers: {
   "allCharacterAmmunition": [],
   "message": "Wszystkie amunicje postaci pobrane pomyślnie",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```

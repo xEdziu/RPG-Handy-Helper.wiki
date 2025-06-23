@@ -114,7 +114,7 @@ headers: {
   },
   "message": "Utworzono harmonogram.",
   "error": 200,
-  "timestamp": "2025-05-06T00:01:42.767+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -293,7 +293,7 @@ headers: {
       "weightOfTimeSlot": 1.5
     }
   ],
-  "timestamp": "2025-05-06T00:29:08.891+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -352,7 +352,7 @@ headers: {
   },
   "message": "Pobrano dostępność gracza.",
   "error": 200,
-  "timestamp": "2025-05-06T00:28:14.859+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -417,7 +417,7 @@ headers: {
   ],
   "message": "Pobrano dostępność graczy.",
   "error": 200,
-  "timestamp": "2025-05-06T07:34:33.664+00:00"
+  "timestamp": "..."
 }
 ```
 

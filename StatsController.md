@@ -65,7 +65,7 @@ headers: {
 ],
 "message": "Statystyki zostały pobrane.",
 "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+"timestamp": "..."
 }
 
 ```
@@ -89,7 +89,7 @@ headers: {
 },
 "message": "Statystyka została pobrana.",
 "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+"timestamp": "..."
 }
 ```
 
@@ -118,7 +118,7 @@ headers: {
   ],
   "message": "Statystyki zostały pobrane dla administratora.",
   "error": 200,
-  "timestamp":  "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -148,7 +148,7 @@ headers: {
 {
   "message": "Statystyka została dodana.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -168,7 +168,7 @@ headers: {
 {
   "message": "Zmienność statystyki została zmieniona.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 #### Possible Errors
@@ -199,7 +199,7 @@ headers: {
 {
   "message": "Statystyka została zaktualizowana.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

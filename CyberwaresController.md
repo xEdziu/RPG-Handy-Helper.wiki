@@ -82,7 +82,7 @@ headers: {
   ],
   "message": "Pobrano wszystkie wszczepy.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -112,7 +112,7 @@ headers: {
   },
   "message": "Pobrano wszczep o id 1",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -146,7 +146,7 @@ headers: {
   ],
   "message": "Pobrano wszystkie wszczepy.",
   "error": 200,
-  "timestamp":  "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -181,7 +181,7 @@ headers: {
 {
   "message": "Wszczep został dodany.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -218,7 +218,7 @@ headers: {
 {
   "message": "Wszczep został zaktualizowany.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

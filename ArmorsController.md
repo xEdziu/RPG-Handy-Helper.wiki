@@ -84,7 +84,7 @@ headers: {
   ],
   "message": "Pobrano pancerze",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -111,7 +111,7 @@ headers: {
   },
   "message": "Pobrano pancerz",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -142,7 +142,7 @@ headers: {
   ],
   "message": "Pobrano pancerze",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -174,7 +174,7 @@ headers: {
 {
   "message": "Pancerz został dodany",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -208,7 +208,7 @@ headers: {
 {
   "message": "Pancerz został zaktualizowany",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 

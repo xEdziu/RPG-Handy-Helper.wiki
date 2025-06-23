@@ -79,7 +79,7 @@ headers: {
   ],
   "message": "Pobrano modyfikacje broni",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -105,7 +105,7 @@ headers: {
   },
   "message": "Pobrano modyfikację broni",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -143,7 +143,7 @@ headers: {
   ],
   "message": "Pobrano modyfikacje broni",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -174,7 +174,7 @@ headers: {
 {
   "message": "Dodano modyfikację broni",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -207,7 +207,7 @@ headers: {
 {
   "message": "Zaktualizowano modyfikację broni",
   "error": 200,
-  "timestamp": "2025-05-23T21:16:54.033+00:00"
+  "timestamp": "..."
 }
 ```
 

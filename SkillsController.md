@@ -64,8 +64,8 @@ headers: {
 }
 ],
 "message": "Umiejętności zostały pobrane.",
-"error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+"error": 200, 
+"timestamp": "..."
 }
 
 ```
@@ -90,7 +90,7 @@ headers: {
   },
   "message": "Umiejętność została pobrana.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -125,7 +125,7 @@ headers: {
   ],
   "message": "Umiejętności zostały pobrane dla administratora.",
   "error": 200,
-  "timestamp":  "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 
 ```
@@ -156,7 +156,7 @@ headers: {
 {
   "message": "Umiejętność została dodana.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
@@ -188,7 +188,7 @@ headers: {
 {
   "message": "Umiejętność została zmodyfikowana.",
   "error": 200,
-  "timestamp": "2025-05-22T00:00:00.000+00:00"
+  "timestamp": "..."
 }
 ```
 
