@@ -35,6 +35,7 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
     - [CpRedModCompatibilityController](WeaponModsCompatibilityController) - Compatibility for weapon mods
     #### Custom Controllers
     - [CpRedCustomAmmunitionController](CustomAmmunitionController) - Custom ammunition management
+    - [CpRedCustomArmorsController](CustomArmorsController) - Custom armors management
     #### Character Controllers
     - [CpRedCharacterAmmunitionController](CharacterAmmunitionController) - Managing character ammunition
     - [CpRedCharacterArmorController](CharacterArmorController) - Managing character armors

@@ -55,7 +55,7 @@ headers: {
 
 ## Endpoint Details
 
-### Get AllCustom Ammunition
+### Get All Custom Ammunition
 **Method:** `GET`  
 **Path:** `/rpgSystems/cpRed/customAmmunition/all`
 
@@ -107,6 +107,42 @@ headers: {
 - `400 Bad Request`: Invalid custom ammunition ID.
 - `401 Unauthorized`: User is not logged in.
 - `404 Not Found`:Custom Ammunition with the specified ID does not exist.
+
+---
+
+### Get Custom Ammunition by Game ID
+**Method:** `GET`  
+**Path:** `/rpgSystems/cpRed/customAmmunition/game/{gameId}`
+
+#### Response
+```json
+{
+  "customAmmunition": [
+    {
+      "gameId": 1,
+      "name": "Customowa amunicja",
+      "description": "Customowa amunicja do broni palnej.",
+      "pricePerBullet": 20,
+      "availability": "COSTLY"
+    },
+    {
+      "gameId": 1,
+      "name": "Customowa amunicja ale lepsza",
+      "description": "Może i lata jak zwykła amunicja ale za to jest głośniejsza. Zapytasz więc czemu lepsza? Bo jest droższa.",
+      "pricePerBullet": 20,
+      "availability": "COSTLY"
+    }
+  ],
+  "message": "Customowa amunicja dla gry została pobrana.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Invalid game ID.
+- `401 Unauthorized`: User is not logged in.
+- `404 Not Found`: Game with the specified ID does not exist.
 
 ---
 
@@ -163,7 +199,7 @@ headers: {
 
 ---
 
-### UpdateCustom Ammunition
+### Update Custom Ammunition
 **Method:** `PUT`  
 **Path:** `/admin/rpgSystems/cpRed/customAmmunition/update/{ammunitionId}`
 
