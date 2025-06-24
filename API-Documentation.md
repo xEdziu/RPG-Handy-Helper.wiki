@@ -24,9 +24,18 @@ All API endpoints are available under the base path `/api/v1`.
 
 ### Rpg Systems
 - [RpgSystemsController](RpgSystemsController) - Rpg systems management
-- 
+  
 ### Game
 - [GameController](GameController) - Games management
+
+### Game Room
+- [GameRoomController](GameRoomController) - Game room management
+  
+### Chat
+- [ChatController](ChatController) - Chat management
+
+### Poll
+- [PollController](PollController) - Polls management
 
 ### Cyberpunk Red
 #### Manual Controllers
