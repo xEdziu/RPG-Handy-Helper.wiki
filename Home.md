@@ -18,7 +18,7 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
   - [RpgSystemsController](RpgSystemsController) - Managing rpg systems
   - [GameController](GameController) - Managing games
   - [GameRoomController](GameRoomController) - Managing game room
-    ## Cyberpunk Red
+  ## RPG Systems
   ### Cyberpunk Red
     #### Manual Controllers
     - [CpRedAmmunitionController](AmmunitionController) - Managing ammunition

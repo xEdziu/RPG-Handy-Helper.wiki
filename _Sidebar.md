@@ -1,7 +1,6 @@
 # Navigation
 
 * [Home](Home)
-  * [API Documentation](API-Documentation)
     * [GameNoteController](GameNoteController)
     * [SchedulerController](SchedulerController)
     * [UserController](UserController)
