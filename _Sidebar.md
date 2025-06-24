@@ -23,4 +23,5 @@
     * [WeaponModsController](WeaponModsController)
     ### Character Controllers
     * [CharacterAmmunitionController](CharacterAmmunitionController)
+    * [CharacterArmorController](CharacterArmorController)
  <!--  More controllers will be added here -->
