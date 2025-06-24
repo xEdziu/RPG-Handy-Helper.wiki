@@ -22,6 +22,8 @@
     * [WeaponsController](WeaponsController)
     * [WeaponModsController](WeaponModsController)
     ### Compatibility Controllers
+    * [AmmunitionCompatibilityController](AmmunitionCompatibilityController)
+    * [ModCompatibilityController](WeaponModsCompatibilityController)
     ### Custom Controllers
     ### Character Controllers
     * [CharacterAmmunitionController](CharacterAmmunitionController)
