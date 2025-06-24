@@ -47,6 +47,7 @@ All API endpoints are available under the base path `/api/v1`.
 - [AmmunitionCompatibilityController](AmmunitionCompatibilityController) - Ammunition compatibility management
 - [ModCompatibilityController](WeaponModsCompatibilityController) - Weapon mods compatibility management
 #### Custom Controllers
+- [CustomAmmunitionController](CustomAmmunitionController) - Custom ammunition management
 
 #### Character Controllers
 - [CharacterAmmunitionController](CharacterAmmunitionController) - Character ammunition management
