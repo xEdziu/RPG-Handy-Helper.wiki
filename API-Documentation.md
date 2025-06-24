@@ -49,11 +49,17 @@ All API endpoints are available under the base path `/api/v1`.
 #### Custom Controllers
 - [CustomAmmunitionController](CustomAmmunitionController) - Custom ammunition management
 - [CustomArmorsController](CustomArmorsController) - Custom armors management
+- [CustomCriticalInjuriesController](CustomCriticalInjuriesController) - Custom critical injuries management
+- [CustomCyberwaresController](CustomCyberwaresController) - Custom cyberwares management
+- [CustomEquipmentsController](CustomEquipmentsController) - Custom equipments management
+- [CustomWeaponModsController](CustomWeaponModsController) - Custom weapon mods management
+- [CustomWeaponsController](CustomWeaponsController) - Custom weapons management
 
 #### Character Controllers
 - [CharacterAmmunitionController](CharacterAmmunitionController) - Character ammunition management
 - [CharacterArmorController](CharacterArmorController) - Character armor management
 - [CharacterClassesController](CharacterClassesController) - Character classes management
+
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*

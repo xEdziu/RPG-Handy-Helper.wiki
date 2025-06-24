@@ -27,6 +27,11 @@
     ### Custom Controllers
     * [CustomAmmunitionController](CustomAmmunitionController)
     * [CustomArmorsController](CustomArmorsController)
+    * [CustomCriticalInjuriesController](CustomCriticalInjuriesController)
+    * [CustomCyberwaresController](CustomCyberwaresController)
+    * [CustomEquipmentsController](CustomEquipmentsController)
+    * [CustomWeaponModsController](CustomWeaponModsController)
+    * [CustomWeaponsController](CustomWeaponsController)
     ### Character Controllers
     * [CharacterAmmunitionController](CharacterAmmunitionController)
     * [CharacterArmorController](CharacterArmorController)
