@@ -40,6 +40,10 @@ All API endpoints are available under the base path `/api/v1`.
 - [StatsController](StatsController) - Stats management
 - [WeaponsController](WeaponsController) - Weapons management
 - [WeaponModsController](WeaponModsController) - Weapon mods management
+#### Compatibility Controllers
+
+#### Custom Controllers
+
 #### Character Controllers
 - [CharacterAmmunitionController](CharacterAmmunitionController) - Character ammunition management
 - [CharacterArmorController](CharacterArmorController) - Character armor management
