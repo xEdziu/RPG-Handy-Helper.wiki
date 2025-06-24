@@ -47,6 +47,7 @@ All API endpoints are available under the base path `/api/v1`.
 #### Character Controllers
 - [CharacterAmmunitionController](CharacterAmmunitionController) - Character ammunition management
 - [CharacterArmorController](CharacterArmorController) - Character armor management
+- [CharacterClassesController](CharacterClassesController) - Character classes management
 
 ### Other Categories
 *Links to documentation for other controllers will be added here as they are created.*

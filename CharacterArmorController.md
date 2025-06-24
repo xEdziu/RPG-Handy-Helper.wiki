@@ -1,6 +1,6 @@
 # CpRedCharacterArmorController
 
-This page contains documentation for the `CpRedCharacterArmorController` class, which handles character armor management for Cyberpunk Red.
+This page contains documentation for the `CpRedCharacterArmorController` class, which handles character armors management for Cyberpunk Red.
 
 ## Basic Information  
 **Base Path:** `/api/v1/authorized`  

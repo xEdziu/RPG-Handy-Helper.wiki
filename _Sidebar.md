@@ -26,4 +26,5 @@
     ### Character Controllers
     * [CharacterAmmunitionController](CharacterAmmunitionController)
     * [CharacterArmorController](CharacterArmorController)
+    * [CharacterClassesController](CharacterClassesController)
  <!--  More controllers will be added here -->
