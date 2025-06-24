@@ -137,6 +137,48 @@ headers: {
 
 ---
 
+### Get Custom Armors by Game ID
+**Method:** `GET`  
+**Path:** `/rpgSystems/cpRed/customArmors/game/{gameId}`
+
+#### Response
+```json
+{
+  "customArmor": [
+    {
+      "gameId": 1,
+      "name": "Stalowa zbroja",
+      "type": "BODYWEIGHT_SUIT",
+      "armorPoints": 4,
+      "penalty": 0,
+      "price": 1500,
+      "availability": "COSTLY",
+      "description": "Customowa zbroja wykonana na specjalne zamówienie."
+    },
+    {
+      "gameId": 1,
+      "name": "Pole siłowe",
+      "type": "BULLETPROOF_SHIELD",
+      "armorPoints": 20,
+      "penalty": 0,
+      "price": 15000,
+      "availability": "VERY_EXPENSIVE",
+      "description": "Customowe pole siłowe, które zapewnia doskonałą ochronę przed atakami."
+    }
+  ],
+  "message": "Customowe zbroje do gry zostały pobrane.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Invalid game ID.
+- `401 Unauthorized`: User is not logged in.
+- `404 Not Found`: Game with the specified ID does not exist.
+
+---
+
 ### Get All Custom Armors with Admin Data
 **Method:** `GET`  
 **Path:** `admin/rpgSystems/cpRed/customArmors/all`
