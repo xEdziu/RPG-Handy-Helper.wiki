@@ -30,12 +30,6 @@ All API endpoints are available under the base path `/api/v1`.
 
 ### Game Room
 - [GameRoomController](GameRoomController) - Game room management
-  
-### Chat
-- [ChatController](ChatController) - Chat management
-
-### Poll
-- [PollController](PollController) - Polls management
 
 ### Cyberpunk Red
 #### Manual Controllers

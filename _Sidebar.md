@@ -10,8 +10,6 @@
     * [RpgSystemsController](RpgSystemsController)
     * [GameController](GameController)
     * [GameRoomController](GameRoomController)
-    * [ChatController](ChatController)
-    * [PollController](PollController)
     ## Cyberpunk Red
     ### Manual Controllers
     * [AmmunitionController](AmmunitionController)
