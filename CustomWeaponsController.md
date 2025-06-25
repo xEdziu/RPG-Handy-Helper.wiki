@@ -371,21 +371,21 @@ headers: {
 #### Request
 ```json
 {
-  gameId: 1,
-  requiredSkillId: 1,
-  name: "test weapon",
-  type: "SNIPER_RIFLE",
-  damage: 2,
-  magazineCapacity: 10,
-  numberOfAttacks: 2,
-  handType: 2,
-  isHidden: true,
-  quality: "STANDARD",
-  price: 1000,
-  availability: "VERY_EXPENSIVE",
-  isModifiable: true,
-  modSlots: 3,
-  description: "Jakiś piękny opis"
+  "gameId": 1,
+  "requiredSkillId": 1,
+  "name": "test weapon",
+  "type": "SNIPER_RIFLE",
+  "damage": 2,
+  "magazineCapacity": 10,
+  "numberOfAttacks": 2,
+  "handType": 2,
+  "isHidden": true,
+  "quality": "STANDARD",
+  "price": 1000,
+  "availability": "VERY_EXPENSIVE",
+  "isModifiable": true,
+  "modSlots": 3,
+  "description": "Jakiś piękny opis"
 }
 ```
 
@@ -413,21 +413,21 @@ headers: {
 #### Request
 ```json
 {
-  gameId: 1,
-  requiredSkillId: 2,
-  name: "zmodyfikowany test weapon",
-  type: "ROCKET_LAUNCHER",
-  damage: 4,
-  magazineCapacity: 2,
-  numberOfAttacks: 1,
-  handType: 3,
-  isHidden: false,
-  quality: "EXCELLENT",
-  price: 20000,
-  availability: "SUPER_LUXURY",
-  isModifiable: false,
-  modSlots: 3,
-  description: "Jakiś jeszcze piękniejszy opis"
+  "gameId": 1,
+  "requiredSkillId": 2,
+  "name": "zmodyfikowany test weapon",
+  "type": "ROCKET_LAUNCHER",
+  "damage": 4,
+  "magazineCapacity": 2,
+  "numberOfAttacks": 1,
+  "handType": 3,
+  "isHidden": false,
+  "quality": "EXCELLENT",
+  "price": 20000,
+  "availability": "SUPER_LUXURY",
+  "isModifiable": false,
+  "modSlots": 3,
+  "description": "Jakiś jeszcze piękniejszy opis"
 }
 ```
 
