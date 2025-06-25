@@ -43,7 +43,7 @@ headers: {
   `VERY_EXPENSIVE`,
   `LUXURY`,
   `SUPER_LUXURY`.
-- **description** (String): Description of the weaponMods. Required.
+- **description** (String): Description of the weapon mods. Required.
 
 ### Response Fields
 - **message** (String): Describes the result of the operation.
