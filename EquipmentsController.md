@@ -33,7 +33,7 @@ headers: {
 ## Field Descriptions
 ### Request Body Fields (`EquipmentDto`)
 - **name** (String): Name of the equipment. Required.
-- **price** (Integer): Price for cyberware in eurodollars. Required.
+- **price** (Integer): Price for equipment in eurodollars. Required.
 - **availability** (String): Availability status. Required. Possible values: `CHEAP`,
   `EVERYDAY`,
   `COSTLY`,

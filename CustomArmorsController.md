@@ -19,14 +19,14 @@ headers: {
 
 ## Endpoint Summary
 
-| HTTP Method | Path                                                     | Description                                                            |
-|-------------|----------------------------------------------------------|------------------------------------------------------------------------|
-| GET         | `/rpgSystems/cpRed/customArmors/all`                 | Returns basic info about all available custom armors                   |
-| GET         | `/rpgSystems/cpRed/customArmors/{ArmorId}`       | Returns detailed information about a specific custom armor by ID       |
-| GET         | `/rpgSystems/cpRed/customArmors/game/{gameId}`       | Returns basic info about all available custom armors by game ID        |
-| GET         | `/admin/rpgSystems/cpRed/customArmors/all`           | Returns a full list of all custom armors types with administrative data |
-| POST        | `/rpgSystems/cpRed/customArmors/add`                 | Adds a new custom armor type to the system                             |
-| PUT         | `/rpgSystems/cpRed/customArmors/update/{ArmorId}` | Update custom armor data                                               |
+| HTTP Method | Path                                              | Description                                                            |
+|-------------|---------------------------------------------------|------------------------------------------------------------------------|
+| GET         | `/rpgSystems/cpRed/customArmors/all`              | Returns basic info about all available custom armors                   |
+| GET         | `/rpgSystems/cpRed/customArmors/{armorId}`        | Returns detailed information about a specific custom armor by ID       |
+| GET         | `/rpgSystems/cpRed/customArmors/game/{gameId}`    | Returns basic info about all available custom armors by game ID        |
+| GET         | `/admin/rpgSystems/cpRed/customArmors/all`        | Returns a full list of all custom armors types with administrative data |
+| POST        | `/rpgSystems/cpRed/customArmors/add`              | Adds a new custom armor type to the system                             |
+| PUT         | `/rpgSystems/cpRed/customArmors/update/{armorId}` | Update custom armor data                                               |
 
 
 ---
