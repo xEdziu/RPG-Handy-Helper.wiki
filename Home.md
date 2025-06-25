@@ -46,3 +46,22 @@ RPG Handy Helper is an application supporting tabletop RPG games, offering tools
     - [CpRedCharacterAmmunitionController](CharacterAmmunitionController) - Managing character ammunition
     - [CpRedCharacterArmorController](CharacterArmorController) - Managing character armors
     - [CpRedCharacterClassesController](CharacterClassesController) - Managing character classes
+    - [CpRedCharacterCriticalInjuriesController](CharacterComingSoon) - Managing character critical injuries
+    - [CpRedCharacterCustomAmmunitionController](CharacterComingSoon) - Managing character custom ammunition
+    - [CpRedCharacterCustomArmorsController](CharacterComingSoon) - Managing character custom armors
+    - [CpRedCharacterCustomCriticalInjuriesController](CharacterComingSoon) - Managing character custom critical injuries
+    - [CpRedCharacterCustomCyberwareController](CharacterComingSoon) - Managing character custom cyberwares
+    - [CpRedCharacterCustomEquipmentController](CharacterComingSoon) - Managing character custom equipments
+    - [CpRedCharacterCustomWeaponController](CharacterComingSoon) - Managing character custom weapons
+    - [CpRedCharacterCyberwareController](CharacterComingSoon) - Managing character cyberwares
+    - [CpRedCharacterEnemiesController](CharacterComingSoon) - Managing character enemies
+    - [CpRedCharacterEquipmentController](CharacterComingSoon) - Managing character equipments
+    - [CpRedCharacterFriendsController](CharacterComingSoon) - Managing character friends
+    - [CpRedCharacterLifePathController](CharacterComingSoon) - Managing character life paths
+    - [CpRedCharacterOtherInfoController](CharacterComingSoon) - Managing character other info
+    - [CpRedCharacterSkillsController](CharacterComingSoon) - Managing character skills
+    - [CpRedCharacterStatsController](CharacterComingSoon) - Managing character stats
+    - [CpRedCharacterTragicLoveStoryController](CharacterComingSoon) - Managing character tragic love stories
+    - [CpRedCharacterWeaponController](CharacterComingSoon) - Managing character weapons
+    - [CpRedCharacterWeaponModController](CharacterComingSoon) - Managing character weapon mods
+  

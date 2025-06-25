@@ -59,6 +59,24 @@ All API endpoints are available under the base path `/api/v1`.
 - [CharacterAmmunitionController](CharacterAmmunitionController) - Character ammunition management
 - [CharacterArmorController](CharacterArmorController) - Character armor management
 - [CharacterClassesController](CharacterClassesController) - Character classes management
+- [CharacterCriticalInjuriesController](CharacterComingSoon) - Character critical injuries management
+- [CharacterCustomAmmunitionController](CharacterComingSoon) - Character custom ammunition management
+- [CharacterCustomArmorsController](CharacterComingSoon) - Character custom armors management
+- [CharacterCustomCriticalInjuriesController](CharacterComingSoon) - Character custom critical injuries management
+- [CharacterCustomCyberwareController](CharacterComingSoon) - Character custom cyberwares management
+- [CharacterCustomEquipmentController](CharacterComingSoon) - Character custom equipments management
+- [CharacterCustomWeaponController](CharacterComingSoon) - Character custom weapons management
+- [CharacterCyberwareController](CharacterComingSoon) - Character cyberwares management
+- [CharacterEnemiesController](CharacterComingSoon) - Character enemies management
+- [CharacterEquipmentController](CharacterComingSoon) - Character equipments management
+- [CharacterFriendsController](CharacterComingSoon) - Character friends management
+- [CharacterLifePathController](CharacterComingSoon) - Character life paths management
+- [CharacterOtherInfoController](CharacterComingSoon) - Character other info management
+- [CharacterSkillsController](CharacterComingSoon) - Character skills management
+- [CharacterStatsController](CharacterComingSoon) - Character stats management
+- [CharacterTragicLoveStoryController](CharacterComingSoon) - Character tragic love story management
+- [CharacterWeaponsController](CharacterComingSoon) - Character weapons management
+- [CharacterWeaponModsController](CharacterComingSoon) - Character weapon mods management
 
 
 ### Other Categories
