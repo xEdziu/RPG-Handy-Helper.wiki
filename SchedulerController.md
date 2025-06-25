@@ -29,6 +29,8 @@ headers: {
 | PUT         | `/setFinalDecision`                     | Sets the final decision for a scheduler        |
 | GET         | `/suggestedSlots/{schedulerId}`         | Returns suggested time slots for the scheduler |
 | POST        | `/sendFinalDecisionMails/{schedulerId}` | Sends email confirmation with final decision   |
+| GET         | `/pendingSchedulers`                    | Returns pending schedulers for user            |
+| GET         | `/nextSession/{gameId}`                 | Returns nearest final decision for game        |
 | POST        | `/submitAvailability`                   | Submits availability for a scheduler           |
 | PUT         | `/editAvailability`                     | Edits previously submitted availability        |
 | GET         | `/availability/{schedulerId}`           | Gets current user's submitted availability     |
@@ -118,196 +120,182 @@ headers: {
 }
 ```
 
-
 ---
 
-## Detailed Endpoints
+## Endpoint Details
 
-### Create Scheduler
+### Create a New Scheduler  
 **Method:** `POST`  
-**Path:** `/create`
+**Path:** `/create`  
 
-#### Request
-```json
-{
-  "title": "Spotkanie RPG: Początek Kampanii",
-  "deadline": "2026-12-15T23:59:59",
-  "minimumSessionDurationMinutes": 60,
-  "gameId": 1,
-  "creatorId": 1,
-  "dateRanges": [
-    {
-      "startDate": "2025-12-20",
-      "endDate": "2025-12-22"
-    },
-    {
-      "startDate": "2025-12-27",
-      "endDate": "2025-12-28"
-    }
-  ],
-  "timeRanges": [
-    {
-      "startTime": "18:00:00",
-      "endTime": "22:00:00"
-    },
-    {
-      "startTime": "19:00:00",
-      "endTime": "23:30:00"
-    }
-  ],
-  "participantIds": [1, 2]
-}
-```
+#### Request Body
+- `CreateSchedulerRequest`: JSON object with scheduler details.
 
-#### Response
+#### Response Example
 ```json
 {
   "message": "Utworzono harmonogram.",
   "error": 200,
   "timestamp": "...",
-  "scheduler": "..."
+  "scheduler": { ... }
 }
 ```
+
+#### Possible Errors
+- `400 Bad Request`: Missing or invalid fields.
+- `401 Unauthorized`: User is not authenticated.
+- `403 Forbidden`: User is not the Game Master.
+- `404 Not Found`: Game or creator does not exist.
 
 ---
 
-### Submit Availability
-**Method:** `POST`  
-**Path:** `/submitAvailability`
-
-#### Request
-```json
-{
-  "schedulerId": 1,
-  "slots": [
-    {
-      "startDateTime": "2025-12-20T18:00:00",
-      "endDateTime": "2025-12-20T22:00:00",
-      "availabilityType": "YES"
-    },
-    {
-      "startDateTime": "2025-12-21T19:00:00",
-      "endDateTime": "2025-12-21T23:00:00",
-      "availabilityType": "YES"
-    },
-    {
-      "startDateTime": "2025-12-27T18:00:00",
-      "endDateTime": "2025-12-27T21:00:00",
-      "availabilityType": "NO"
-    },
-    {
-      "startDateTime": "2025-12-28T19:30:00",
-      "endDateTime": "2025-12-28T23:30:00",
-      "availabilityType": "NO"
-    }
-  ]
-}
-```
-
-### Response
-```json
-{
-  "schedulerId": 1,
-  "slots": [
-    {
-      "startDateTime": "2025-12-20T18:00:00",
-      "endDateTime": "2025-12-20T22:00:00",
-      "availabilityType": "YES"
-    },
-    {
-      "startDateTime": "2025-12-21T19:00:00",
-      "endDateTime": "2025-12-21T23:00:00",
-      "availabilityType": "YES"
-    },
-    {
-      "startDateTime": "2025-12-27T18:00:00",
-      "endDateTime": "2025-12-27T21:00:00",
-      "availabilityType": "NO"
-    },
-    {
-      "startDateTime": "2025-12-28T19:30:00",
-      "endDateTime": "2025-12-28T23:30:00",
-      "availabilityType": "NO"
-    }
-  ]
-}
-```
-
-
----
-
-### Edit Availability
-**Method:** `PUT`  
-**Path:** `/editAvailability`
-
-#### Request
-```json
-{
-  "schedulerId": 1,
-  "playerId": 3,
-  "slots": [
-    {
-      "startDateTime": "2025-05-14T18:00:00",
-      "endDateTime": "2025-05-14T21:00:00",
-      "availabilityType": "MAYBE"
-    }
-  ]
-}
-```
-
----
-
-### Set Final Decision
-**Method:** `PUT`  
-**Path:** `/setFinalDecision`
-
-#### Request
-```json
-{
-  "schedulerId": 1,
-  "start": "2025-05-13T19:00:00",
-  "end": "2025-05-13T22:00:00"
-}
-```
-
----
-
-### Suggested Time Slots
+### Get Schedulers for a Specific Game  
 **Method:** `GET`  
-**Path:** `/suggestedSlots/{schedulerId}`
+**Path:** `/forGame/{gameId}`  
 
-#### Response
+#### Path Parameters
+- `gameId` (Long): ID of the game.
+
+#### Response Example
 ```json
 {
-  "message": "Pobrano proponowane przedziały.",
+  "message": "Pobrano listę harmonogramów.",
   "error": 200,
-  "suggestedSlots": [
-    {
-      "start": "2025-12-20T18:00:00",
-      "end": "2025-12-20T22:00:00",
-      "weightOfTimeSlot": 2
-    },
-    {
-      "start": "2025-12-21T19:00:00",
-      "end": "2025-12-21T23:00:00",
-      "weightOfTimeSlot": 1.5
-    }
-  ],
+  "timestamp": "...",
+  "schedulers": [ ... ]
+}
+```
+
+#### Possible Errors
+- `403 Forbidden`: User does not belong to the game.
+- `404 Not Found`: Game not found.
+
+---
+
+### Get Scheduler by ID  
+**Method:** `GET`  
+**Path:** `/{schedulerId}`  
+
+#### Path Parameters
+- `schedulerId` (Long): ID of the scheduler.
+
+#### Response Example
+```json
+{
+  "message": "Pobrano harmonogram.",
+  "error": 200,
+  "timestamp": "...",
+  "scheduler": { ... }
+}
+```
+
+#### Possible Errors
+- `403 Forbidden`: User has no access to this scheduler.
+- `404 Not Found`: Scheduler not found.
+
+---
+
+### Edit an Existing Scheduler  
+**Method:** `PUT`  
+**Path:** `/edit`  
+
+#### Request Body
+- `EditSchedulerRequest`: Updated scheduler details.
+
+#### Response Example
+```json
+{
+  "message": "Zaktualizowano scheduler.",
+  "error": 200,
+  "timestamp": "...",
+  "scheduler": { ... }
+}
+```
+
+#### Possible Errors
+- `403 Forbidden`: User is not the creator.
+- `400 Bad Request`: Invalid fields.
+- `404 Not Found`: Scheduler not found.
+
+---
+
+### Delete a Scheduler  
+**Method:** `DELETE`  
+**Path:** `/delete/{schedulerId}`  
+
+#### Path Parameters
+- `schedulerId` (Long): ID of the scheduler.
+
+#### Response Example
+```json
+{
+  "message": "Scheduler został usunięty.",
+  "error": 200,
   "timestamp": "..."
 }
 ```
 
-> [!NOTE]
-> Weighted time slots are calculated based on the availability of all participants. The higher the weight, the more participants are available during that time.
-> `YES = 1`, `MAYBE = 0.5`, `NO = -1.0`.
+#### Possible Errors
+- `403 Forbidden`: Only the creator can delete.
+- `404 Not Found`: Scheduler not found.
 
 ---
 
-### Send Final Decision Mails
-**Method:** `POST`  
-**Path:** `/sendFinalDecisionMails/{schedulerId}`
+### Set Final Decision  
+**Method:** `PUT`  
+**Path:** `/setFinalDecision`  
 
-#### Response
+#### Request Body
+- `SetFinalDecisionRequest`: Final decision timeslot.
+
+#### Response Example
+```json
+{
+  "message": "Ustawiono ostateczny termin.",
+  "error": 200,
+  "timestamp": "...",
+  "scheduler": { ... }
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Slot too short or invalid time.
+- `403 Forbidden`: Only the creator can finalize.
+- `404 Not Found`: Scheduler not found.
+
+---
+
+### Suggest Time Slots  
+**Method:** `GET`  
+**Path:** `/suggestedSlots/{schedulerId}`  
+
+#### Path Parameters
+- `schedulerId` (Long): Scheduler ID.
+
+#### Response Example
+```json
+{
+  "message": "Pobrano proponowane przedziały.",
+  "error": 200,
+  "timestamp": "...",
+  "suggestedSlots": [ ... ]
+}
+```
+
+#### Possible Errors
+- `403 Forbidden`: No access to scheduler.
+- `404 Not Found`: Scheduler not found.
+
+---
+
+### Send Final Decision Mails  
+**Method:** `POST`  
+**Path:** `/sendFinalDecisionMails/{schedulerId}`  
+
+#### Path Parameters
+- `schedulerId` (Long): Scheduler ID.
+
+#### Response Example
 ```json
 {
   "message": "Wysłano wiadomości e-mail z potwierdzeniem terminu.",
@@ -316,209 +304,99 @@ headers: {
 }
 ```
 
+#### Possible Errors
+- `400 Bad Request`: Already sent or no decision.
+- `403 Forbidden`: Only creator can send.
+- `404 Not Found`: Scheduler not found.
+
 ---
 
-### Get Player Availability
-**Method:** `GET`  
-**Path:** `/availability/{schedulerId}`
+### Submit Availability  
+**Method:** `POST`  
+**Path:** `/submitAvailability`  
 
-#### Response
+#### Request Body
+- `SubmitAvailabilityRequest`: Availability slot list.
+
+#### Response Example
 ```json
 {
-  "availability": {
-    "playerId": 1,
-    "availability": [
-      {
-        "startDateTime": "2025-12-20T18:00:00",
-        "endDateTime": "2025-12-20T22:00:00",
-        "availabilityType": "YES"
-      },
-      {
-        "startDateTime": "2025-12-21T19:00:00",
-        "endDateTime": "2025-12-21T23:00:00",
-        "availabilityType": "YES"
-      },
-      {
-        "startDateTime": "2025-12-27T18:00:00",
-        "endDateTime": "2025-12-27T21:00:00",
-        "availabilityType": "NO"
-      },
-      {
-        "startDateTime": "2025-12-28T19:30:00",
-        "endDateTime": "2025-12-28T23:30:00",
-        "availabilityType": "NO"
-      }
-    ]
-  },
+  "message": "Dostępność została zapisana.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: Invalid slot ranges.
+- `403 Forbidden`: Not a participant.
+- `404 Not Found`: Scheduler not found.
+
+---
+
+### Edit Availability  
+**Method:** `PUT`  
+**Path:** `/editAvailability`  
+
+#### Request Body
+- `SubmitAvailabilityRequest`: Updated availability slot list.
+
+#### Response Example
+```json
+{
+  "message": "Dostępność została zaktualizowana.",
+  "error": 200,
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- Same as `submitAvailability`.
+
+---
+
+### Get Current User Availability  
+**Method:** `GET`  
+**Path:** `/availability/{schedulerId}`  
+
+#### Path Parameters
+- `schedulerId` (Long): Scheduler ID.
+
+#### Response Example
+```json
+{
   "message": "Pobrano dostępność gracza.",
   "error": 200,
-  "timestamp": "..."
+  "timestamp": "...",
+  "availability": { ... }
 }
 ```
 
-### Get All Players' Availability
-**Method:** `GET`
-**Path:** `/availability/{schedulerId}/all`
+---
 
-#### Response
+### Get All Player Availabilities  
+**Method:** `GET`  
+**Path:** `/availability/{schedulerId}/all`  
+
+#### Response Example
 ```json
 {
-  "availability": [
-    {
-      "playerId": 1,
-      "availability": [
-        {
-          "startDateTime": "2025-12-20T18:00:00",
-          "endDateTime": "2025-12-20T22:00:00",
-          "availabilityType": "YES"
-        },
-        {
-          "startDateTime": "2025-12-21T19:00:00",
-          "endDateTime": "2025-12-21T23:00:00",
-          "availabilityType": "MAYBE"
-        },
-        {
-          "startDateTime": "2025-12-27T18:00:00",
-          "endDateTime": "2025-12-27T21:00:00",
-          "availabilityType": "NO"
-        },
-        {
-          "startDateTime": "2025-12-28T19:30:00",
-          "endDateTime": "2025-12-28T23:30:00",
-          "availabilityType": "NO"
-        }
-      ]
-    },
-    {
-      "playerId": 2,
-      "availability": [
-        {
-          "startDateTime": "2025-12-20T18:00:00",
-          "endDateTime": "2025-12-20T22:00:00",
-          "availabilityType": "YES"
-        },
-        {
-          "startDateTime": "2025-12-21T19:00:00",
-          "endDateTime": "2025-12-21T23:00:00",
-          "availabilityType": "MAYBE"
-        },
-        {
-          "startDateTime": "2025-12-27T18:00:00",
-          "endDateTime": "2025-12-27T21:00:00",
-          "availabilityType": "NO"
-        },
-        {
-          "startDateTime": "2025-12-28T19:30:00",
-          "endDateTime": "2025-12-28T23:30:00",
-          "availabilityType": "NO"
-        }
-      ]
-    }
-  ],
   "message": "Pobrano dostępność graczy.",
   "error": 200,
-  "timestamp": "..."
-}
-```
-
----
-
-### Edit Scheduler
-**Method:** `PUT`  
-**Path:** `/edit`
-
-#### Request
-```json
-{
-  "schedulerId": 1,
-  "title": "Zmieniony tytuł sesji RPG",
-  "deadline": "2025-12-20T20:00:00",
-  "minimumSessionDurationMinutes": 180,
-  "dateRanges": [
-    {
-      "startDate": "2025-12-25",
-      "endDate": "2025-12-27"
-    },
-    {
-      "startDate": "2025-12-30",
-      "endDate": "2025-12-31"
-    }
-  ],
-  "timeRanges": [
-    {
-      "startTime": "18:00:00",
-      "endTime": "22:00:00"
-    },
-    {
-      "startTime": "19:00:00",
-      "endTime": "23:30:00"
-    }
-  ],
-  "participantIds": [1, 2]
-}
-```
-
-#### Response
-```json
-{
-  "message": "Zaktualizowano scheduler.",
-  "error": 200,
   "timestamp": "...",
-  "scheduler": "..."
+  "availability": [ ... ]
 }
 ```
 
----
-
-### Get Schedulers for Game
-**Method:** `GET`  
-**Path:** `/forGame/{gameId}`
-
-#### Response
-```json
-{
-  "message": "Pobrano listę schedulerów.",
-  "error": 200,
-  "timestamp": "...",
-  "schedulers": "..."
-}
-```
-
----
-
-### Get Scheduler by ID
-**Method:** `GET`  
-**Path:** `/{schedulerId}`
-
-#### Response
-```json
-{
-  "message": "Pobrano scheduler.",
-  "error": 200,
-  "timestamp": "...",
-  "scheduler": "..."
-}
-```
-
----
-
-### Delete Scheduler
-**Method:** `DELETE`  
-**Path:** `/delete/{schedulerId}`
-
-#### Response
-```json
-{
-  "message": "Usunięto scheduler.",
-  "error": 200,
-  "timestamp": "..."
-}
-```
+#### Possible Errors
+- `403 Forbidden`: User has no access to scheduler.
+- `404 Not Found`: Scheduler not found.
 
 ---
 
 ## Common Troubleshooting Tips
-- **403 Forbidden**: Only the scheduler creator can edit or delete it.
-- **400 Bad Request**: Availability overlaps or is shorter than required.
-- **404 Not Found**: Scheduler ID or Game ID not found.
-- **401 Unauthorized**: Missing XSRF token or not logged in.
+
+- **Missing XSRF Token**: Ensure the `X-XSRF-TOKEN` header is included in every request.
+- **Finalized Scheduler**: You cannot edit a scheduler or submit availability once finalized.
+- **Access Issues**: Only GameMasters can create/edit/delete schedulers.
+- **Validation Errors**: Ensure date ranges, time ranges, and availability slots are valid.
