@@ -26,6 +26,7 @@ headers: {
 | POST        | `/user/setUserPhotoPath`          | Sets the user's photo path (URL string)       |
 | PUT         | `/user/update`                    | Updates user profile data                     |
 | POST        | `/user/photo`                     | Uploads a new profile photo (multipart file)  |
+| GET         | `/user/photo`                     | Returns path to users profile pic             |
 | GET         | `/user/photo/{filename}`          | Returns user photo as byte array              |
 | GET         | `/user/photo/username/{username}` | Returns username’s profile pic path           |
 | GET         | `/user/photo/defaults`            | Get a list of default profile pictures        |
@@ -160,6 +161,26 @@ Form-data:
 #### Possible Errors
 - `400 Bad Request`: No file provided, invalid type, or too large.
 - `401 Unauthorized`: User not authenticated.
+
+---
+
+### Set User Photo Path  
+**Method:** `GET`  
+**Path:** `/user/photo`
+
+#### Response
+```json
+{
+  "message": "Pobrano aktualną ścieżkę zdjęciową użytkownika.",
+  "error": 200,
+  "userPhotoPath": "/img/profilePics/defaultProfilePic.png",
+  "timestamp": "..."
+}
+```
+
+#### Possible Errors
+- `400 Bad Request`: User not authenticated.
+
 
 ---
 
