@@ -164,7 +164,7 @@ Form-data:
 
 ---
 
-### Set User Photo Path  
+### Get User Photo Path  
 **Method:** `GET`  
 **Path:** `/user/photo`
 
